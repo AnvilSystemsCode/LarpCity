@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-12-20T02:55:08Z",
+  "suite": "mock-only (not verified research)",
+  "tests": [
+    {
+      "name": "happy_path_valid_schema_dedupe",
+      "passed": true,
+      "detail": {
+        "findings_valid": 2,
+        "invalid_tier_dropped": true,
+        "dup_url_dropped": true
+      }
+    },
+    {
+      "name": "mock_flagged_not_real",
+      "passed": true,
+      "detail": {
+        "receipt_is_mock": true
+      }
+    },
+    {
+      "name": "quote_verification",
+      "passed": true,
+      "detail": {
+        "claim": "Mock claim about pricing",
+        "url": "https://example.test/pricing",
+        "source_title": "Mock Pricing",
+        "publisher": "Mock",
+        "source_type": "official_vendor_pricing",
+        "outcome_tier": "official_pricing",
+        "quote": "Price is 100 SEK",
+        "areas": [
+          "billing"
+        ],
+        "vendor": "MockVendor",
+        "confidence": "high",
+        "verify_status": "verified",
+        "http_status": 200,
+        "quote_found": true,
+        "is_mock": true
+      }
+    },
+    {
+      "name": "parse_failure_counted",
+      "passed": true,
+      "detail": {
+        "errors": [
+          "json_parse_failed",
+          "json_parse_failed:ValueError"
+        ],
+        "findings_valid": 0
+      }
+    },
+    {
+      "name": "failed_worker_counted",
+      "passed": true,
+      "detail": {
+        "errors": [
+          "empty_response"
+        ]
+      }
+    },
+    {
+      "name": "spend_cap_blocks_overrun",
+      "passed": true,
+      "detail": {
+        "cap_usd": 2.0
+      }
+    },
+    {
+      "name": "fetch_404_not_verified",
+      "passed": true,
+      "detail": {
+        "claim": "404 claim",
+        "url": "https://example.test/missing",
+        "quote": "",
+        "verify_status": "partial",
+        "http_status": 404,
+        "quote_found": false,
+        "is_mock": true
+      }
+    }
+  ],
+  "passed": 7,
+  "failed": 0,
+  "overall": "passed"
+}

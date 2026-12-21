@@ -1,0 +1,171 @@
+source_id,url,title,domain_class,http_status,verification,source_types,publishers,finding_ids
+S001,https://www.servicetitan.com/pricing,ServiceTitan Pricing and Plans Cost Information,servicetitan,200,verified,official_vendor;official_vendor_pricing,ServiceTitan,W01-F01;W01-F02;W01-F03;W01-F04;W01-F05;W01-F06;W01-F07
+S002,https://www.servicetitan.com/max,ServiceTitan | Max Package,servicetitan,200,verified,official_vendor,ServiceTitan,W01-F08;W01-F09
+S003,https://developer.servicetitan.io/docs/apis,ServiceTitan,servicetitan,200,verified,official_vendor_docs,ServiceTitan Developer Portal,W01-F10;W01-F11
+S004,https://www.servicetitan.com/industries/electrical-software,"Best Electrical Contractor Software 2026 | Estimating, Invoice, Scheduling",servicetitan,200,verified,official_vendor,ServiceTitan;servicetitan.com,W01-F12;W13-F09
+S005,https://www.servicetitan.com/features,All Features and Products | ServiceTitan,servicetitan,200,verified,official_vendor,ServiceTitan,W01-F13
+S006,https://www.housecallpro.com/pricing/,Housecall Pro Pricing & Plans | Try Free for 14 Days,housecallpro,200,verified,official_vendor_pricing,housecallpro.com,W02-F01;W02-F02;W02-F03;W02-F04;W02-F12;W02-F13
+S007,https://docs.housecallpro.com/,Housecall Pro | Stoplight,housecallpro,200,verified,official_vendor_docs,docs.housecallpro.com,W02-F05;W02-F06
+S008,https://help.housecallpro.com/en/articles/8505035-api-overview,API Overview | Housecall Pro Help Center,housecallpro,200,verified,official_vendor_docs,help.housecallpro.com,W02-F07
+S009,https://www.housecallpro.com/field-service-management-software/,Field Service Management Software to Grow Your Business,housecallpro,200,verified,official_vendor,housecallpro.com,W02-F08
+S010,https://www.housecallpro.com/terms/,Terms & Conditions - Housecall Pro,housecallpro,200,verified,official_vendor,housecallpro.com,W02-F09;W02-F10
+S011,https://www.housecallpro.com/,Home Services Business Management Software - Housecall Pro,housecallpro,200,verified,official_vendor,housecallpro.com,W02-F11
+S012,https://www.gohighlevel.com/pricing,HighLevel Pricing,gohighlevel,200,verified,official_vendor;official_vendor_pricing,gohighlevel.com,W03-F01;W03-F02;W03-F08;W03-R2-F07
+S013,https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide,"HighLevel Pricing & Billing: Wallets, Charges, Rebilling : HighLevel Support Portal",gohighlevel,200,verified,official_vendor_docs;official_vendor_pricing,HighLevel Support Portal;help.gohighlevel.com,W03-F03;W03-F04;W03-F05;W03-F06;W03-F07;W03-F13;W03-R2-F08;W03-R2-F09;W03-R2-F10;W03-R2-F11;W03-R2-F12
+S014,https://www.gohighlevel.com/crm,CRM for Agencies | Centralize & Scale with HighLevel,gohighlevel,200,verified,official_vendor,gohighlevel.com,W03-F09
+S015,https://www.gohighlevel.com/,GoHighLevel - It's time to take your Agency to the Next Level,gohighlevel,200,verified,official_vendor,gohighlevel.com,W03-F10;W15-R2-F11
+S016,https://www.gohighlevel.com/saas-mode,Welcome To SaaS Mode,gohighlevel,200,verified,official_vendor,gohighlevel.com,W03-F11
+S017,https://founder.gohighlevel.com/,HighLevel Founder Plan — Build Your Fortune with AI & Automation,gohighlevel,200,verified,official_vendor,founder.gohighlevel.com,W03-F12
+S018,https://www.servicetitan.com/features/payments,Payment Processing for Service Businesses | ServiceTitan,servicetitan,200,verified,official_vendor;official_vendor_pricing,servicetitan.com,W04-F01;W04-F02;W04-F03
+S019,https://www.housecallpro.com/features/payment/,Instant Online Card Payment Processing Software for Field Service,housecallpro,200,verified,official_vendor;official_vendor_pricing,housecallpro.com,W04-F04;W04-F05;W04-F06;W04-R2-F01;W04-R2-F02;W04-R2-F03;W04-R2-F04;W04-R2-F11
+S020,https://help.gohighlevel.com/support/solutions/articles/155000002377-manage-payment-methods-displayed-with-stripe-integration,Manage payment methods displayed with Stripe integration : HighLevel Support Portal,gohighlevel,200,verified,official_vendor_docs,help.gohighlevel.com,W04-F07;W04-F08
+S021,https://stripe.com/en-se/checkout/payment-links,Create Payment Links That Convert | Stripe Checkout,stripe,200,verified,official_vendor,stripe.com,W04-F09;W04-F10;W04-F11;W04-R2-F09
+S022,https://stripe.com/en-se/payments/features,Stripe Payments | Features and Process,stripe,200,verified,official_vendor,stripe.com,W04-F12
+S023,https://www4.skatteverket.se/rattsligvagledning/edition/2026.14/2943.html,,sweden_official,200,verified,regulatory,skatteverket.se,W04-F13;W04-F14;W04-F15;W12-R2-F10;W12-R2-F11;W12-R2-F12
+S024,https://developers.google.com/my-business/content/faq,Frequently Asked Questions  |  Google Business Profile APIs  |  Google for Developers,google,200,verified,official_vendor_docs,Google for Developers;developers.google.com,W05-F01;W05-F02;W05-F03;W05-F11;W05-R2-F05
+S025,https://developers.google.com/my-business/content/overview,Business Profile overview  |  Google Business Profile APIs  |  Google for Developers,google,200,verified,official_vendor_docs,Google for Developers,W05-F04
+S026,https://developers.google.com/my-business/content/reviews-api,Work with reviews using the Reviews API (v1alpha)  |  Google Business Profile APIs  |  Google for Developers,google,200,verified,official_vendor_docs,Google for Developers;developers.google.com,W05-F05;W05-F06;W05-F07;W05-F08;W05-R2-F02;W05-R2-F03;W05-R2-F04
+S027,https://developers.google.com/my-business/content/policies,Google Business Profile APIs  |  Google for Developers,google,200,verified,official_vendor_docs;regulatory,Google for Developers;developers.google.com,W05-F09;W05-F10;W05-R2-F06;W05-R2-F07;W05-R2-F09
+S028,https://support.google.com/business/answer/3474122?hl=en,Tips to get more reviews - Google Business Profile Help,google,200,verified,official_vendor_docs,Google Business Profile Help,W05-F12;W05-F13
+S029,https://whatsappbusiness.com/policy/,Business Policy | WhatsApp for Business,whatsapp,200,verified,official_vendor_docs,whatsappbusiness.com,W06-F01;W06-F02;W06-F03
+S030,https://www.twilio.com/en-us/legal/messaging-policy,Twilio Messaging Policy | Twilio,twilio,200,verified,official_vendor_docs,twilio.com,W06-F04;W06-F05;W06-F06;W06-F07;W06-F08;W06-R2-F03
+S031,https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in,Get opt-in for WhatsApp | Meta for Developers,facebook,200,verified,official_vendor_docs,developers.facebook.com,W06-F09
+S032,https://help.brevo.com/hc/en-us/articles/213405965-Build-a-legitimate-contacts-database-for-optimal-deliverability-and-compliance,Just a moment...,brevo,403,verified_search_annotation,official_vendor_docs,help.brevo.com,W06-F10
+S033,https://corp-backend.brevo.com/wp-content/uploads/2025/06/20250624-BREVO-Additional-Terms-Marketing-Platform-Messaging-API-INC-1.pdf,,brevo,200,verified,official_vendor_pricing,corp-backend.brevo.com,W06-F11
+S034,https://www.whatsapp.com/legal/WhatsApp-Terms-for-WhatsApp-Business-Platform/revisions/20240216,Error,whatsapp,400,verified_search_annotation,official_vendor_docs,whatsapp.com,W06-F12
+S035,https://www.housecallpro.com/features/scheduling-software/,Field Service Technician and Job Scheduling Software | Housecall Pro,housecallpro,200,verified,official_vendor,housecallpro.com,W07-F01;W07-F02;W07-F03
+S036,https://www.servicetitan.com/features/pro/scheduling,ServiceTitan Scheduling Pro,servicetitan,200,verified,official_vendor,servicetitan.com,W07-F04;W07-F05
+S037,https://help.servicetitan.com/docs/use-optimize-technician-route,Use Optimize Technician Route,servicetitan,200,verified,official_vendor_docs,help.servicetitan.com,W07-F06;W07-F07
+S038,https://www.servicetitan.com/features/pro/dispatch,Dispatch Pro | ServiceTitan,servicetitan,200,verified,official_vendor,servicetitan.com,W07-F08;W07-F09
+S039,https://github.com/Project-OSRM/osrm-backend,GitHub - Project-OSRM/osrm-backend: Open Source Routing Machine - C++ backend · GitHub,github,200,verified,oss_repo,github.com,W07-F10
+S040,https://github.com/VROOM-Project/vroom,GitHub - VROOM-Project/vroom: Vehicle Routing Open-source Optimization Machine · GitHub,github,200,verified,oss_repo,github.com,W07-F11
+S041,https://eur-lex.europa.eu/eli/reg/2016/679/oj,Regulation - 2016/679 - EN - gdpr - EUR-Lex,eur-lex.europa.eu,200,verified,regulatory,eur-lex.europa.eu,W07-F12;W06-R2-F07
+S042,https://www.skatteverket.se/,"Startsida 
+ | Skatteverket",sweden_official,200,partial,regulatory,Skatteverket;skatteverket.se,W07-F13;W14-F12
+S043,https://www.gohighlevel.com/voice-ai,HighLevel Voice AI | AI Receptionist for Calls and Appointments,gohighlevel,200,verified,official_vendor;official_vendor_pricing,gohighlevel.com,W08-F01;W08-F02;W08-F03;W08-F06
+S044,https://help.gohighlevel.com/support/solutions/articles/155000003911-overview-of-voice-ai-agents,Features & Benefits Overview of Voice AI Agents in HighLevel : HighLevel Support Portal,gohighlevel,200,verified,official_vendor_docs,help.gohighlevel.com,W08-F04;W08-F05
+S045,https://elevenlabs.io/agents/ai-answering-service,AI Answering Service & AI Virtual Receptionist | 24/7 Support,elevenlabs,200,verified,official_vendor,elevenlabs.io,W08-F07
+S046,https://www.servicetitan.com/features/pro/virtual-agent,AI Virtual Agent for Trades & Services Businesses | ServiceTitan Pro,servicetitan,200,verified,official_vendor,servicetitan.com,W08-F08
+S047,https://help.servicetitan.com/docs/phone-integrations-in-servicetitan,Phone integrations in ServiceTitan,servicetitan,200,verified,official_vendor_docs,help.servicetitan.com,W08-F09;W08-F10
+S048,https://help.servicetitan.com/docs/ai-voice-agent-for-basic-phones-and-phones-pro-faq,AI Voice Agent for Basic Phones and Phones Pro - FAQ,servicetitan,200,verified,official_vendor_docs,help.servicetitan.com,W08-F11;W08-F12;W08-F13
+S049,https://data.arbetsformedlingen.se/documents/jobposting/DirectTransferredJobPostingAPIdocumentation.pdf,,sweden_official,200,verified,official_vendor_docs,data.arbetsformedlingen.se;data.arbetsformedlingen.se (Arbetsförmedlingen),W09-F01;W09-F02;W09-F03;W09-F04;W09-F05;W09-R2-F03
+S050,https://arbetsformedlingen.se/for-arbetsgivare/kom-igang-med-din-rekrytering/annonsera-i-platsbanken/for-over-annonser-till-platsbanken,För över annonser till Platsbanken - Arbetsförmedlingen,sweden_official,200,verified,regulatory,arbetsformedlingen.se (Arbetsförmedlingen),W09-F06
+S051,https://docs.indeed.com/legal-terms/additional-api-terms-and-guidelines,Additional API Terms and Guidelines | Indeed Partner Docs,indeed,200,verified,official_vendor_docs,docs.indeed.com;docs.indeed.com (Indeed),W09-F07;W09-R2-F01;W09-R2-F02
+S052,https://www.linkedin.com/legal/l/job-posting-api-terms,LinkedIn Job Posting API Terms,linkedin,200,verified,official_vendor_docs,linkedin.com (LinkedIn),W09-F08;W09-F09
+S053,https://join.com/en/pricing,Pricing: Simple plans for SMB recruiters,join,200,verified,official_vendor_pricing,join.com (Join),W09-F10
+S054,https://join.com/en/features/pipeline,Hiring pipeline: Kanban candidate management,join,200,verified,official_vendor_docs,join.com (Join),W09-F11
+S055,https://join.com/en/features/recruitment-automation,Recruitment automation: Emails and rejections on autopilot,join,200,verified,official_vendor_docs,join.com (Join),W09-F12
+S056,https://join.com/en/features/scheduling,Interview scheduling: Let candidates book their own time slot,join,200,verified,official_vendor_docs,join.com (Join),W09-F13
+S057,https://bolagsverket.se/apierochoppnadata/hamtaforetagsinformation/apiforatthamtaforetagsinformation.3988.html,API för att hämta företagsinformation – Bolagsverket,sweden_official,200,verified,official_vendor_docs;official_vendor_pricing;regulatory,Bolagsverket;bolagsverket.se,W10-F01;W10-F02;W10-F03;W10-F04;W10-F12;W10-R2-F01;W10-R2-F02
+S058,https://prospektbasen.se/en/data,,prospektbasen.se,,verified_search_annotation,official_vendor,Prospektbasen;prospektbasen.se,W10-F05;W10-R2-F07
+S059,https://prospektbasen.se/en/about,,prospektbasen.se,,verified_search_annotation,official_vendor,Prospektbasen,W10-F06
+S060,https://prospektbasen.se/en/brf-registret,,prospektbasen.se,,verified_search_annotation,official_vendor,Prospektbasen,W10-F07
+S061,https://prospektbasen.se/en/insikter/selling-into-sweden-b2b-prospecting-guide,,prospektbasen.se,,verified_search_annotation,official_vendor,Prospektbasen,W10-F08
+S062,https://www.faktabrf.se/,FaktaBRF > Start,faktabrf.se,200,verified,official_vendor,FaktaBRF,W10-F09;W10-F10;W10-F11
+S063,https://help.servicetitan.com/docs/get-started-with-marketing-pro-ads,Get started with Marketing Pro Ads,servicetitan,200,verified,official_vendor_docs,help.servicetitan.com,W11-F01
+S064,https://help.servicetitan.com/docs/configure-the-marketing-pro-meta-ads-facebook-integration,Configure the Marketing Pro Meta Ads (Facebook) integration,servicetitan,200,verified,official_vendor_docs,help.servicetitan.com,W11-F02;W11-F03;W11-F04;W11-F05;W11-F06;W11-F07;W11-R2-F07;W11-R2-F08
+S065,https://developers.facebook.com/docs/marketing-api/call-ads,Error,facebook,400,verified_search_annotation,official_vendor_docs,developers.facebook.com,W11-F08;W11-F09
+S066,https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-cli/command-reference,Command Reference | Meta for Developers,facebook,200,verified,official_vendor_docs,developers.facebook.com,W11-F10
+S067,https://business-api.tiktok.com/portal/docs/create-a-regular-upgraded-smart-web-campaign/v1.3,Create a regular Upgraded Smart+ TikTok Web Campaign via API,tiktok,200,verified,official_vendor_docs,business-api.tiktok.com,W11-F11
+S068,https://developers.google.com/google-ads/api/docs/api-policy/access-levels,Access levels and permissible use  |  Google Ads API  |  Google for Developers,google,200,verified,official_vendor_docs,developers.google.com,W11-F12;W11-R2-F05
+S069,https://developers.google.com/google-ads/api/docs/conversions/upload-offline,Manage offline conversions  |  Google Ads API  |  Google for Developers,google,200,verified,official_vendor_docs,developers.google.com,W11-F13;W11-R2-F06
+S070,https://www.skatteverket.se/foretag/drivaforetag/bokforingochbokslut/bokforingvadkraverlagen.4.18e1b10334ebe8bc80005195.html,"Bokföring – vad kräver lagen?
+ | Skatteverket",sweden_official,200,verified,regulatory,skatteverket.se,W12-F01;W12-F02
+S071,https://www.hogia.se/produkter/hogia-openbusiness,"Ekonomisystem online med smart automatisering | Hogia
+ | Hogia",hogia,200,verified,official_vendor_pricing,hogia.se,W12-F03;W12-F04
+S072,https://www.fortnox.se/paket/affarssystem,Automatiserat affärssystem för större bolag och koncerner | Fortnox,fortnox,200,verified,official_vendor,fortnox.se,W12-F05;W12-F06;W12-F07
+S073,https://www.bokio.se/,"Bokföringsprogram, fakturering, lönehantering & företagskonto | Bokio",bokio,200,verified,official_vendor;official_vendor_pricing,bokio.se,W12-F08;W12-F09
+S074,https://www.skatteverket.se/servicelankar/otherlanguages/englishengelska/businessesandemployers/startingandrunningaswedishbusiness/declaringtaxesbusinesses/rotandrutwork/payment/requestingpayment.4.8dcbbe4142d38302d7cdc.html,"Requesting payment – how to do it 
+ | Skatteverket",sweden_official,200,verified,regulatory,skatteverket.se,W12-F10;W12-F11
+S075,https://www.skatteverket.se/download/18.262c54c219391f2e9634df4/1736339078938/skatteavdrag-och-arbetsgivaravgifter-skv401-utgava30.pdf,,sweden_official,200,verified,regulatory,skatteverket.se,W12-F12;W12-F13
+S076,https://www.housecallpro.com/industries/electrical-contractor-software/job-costing/,Job Costing Software for Electricians - Track Costs & Boost Profit,housecallpro,200,verified,official_vendor,housecallpro.com,W13-F01;W13-F02;W13-R2-F01;W13-R2-F02
+S077,https://help.servicetitan.com/docs/run-the-job-costing-tool,Run the Job Costing tool,servicetitan,200,verified,official_vendor_docs,help.servicetitan.com,W13-F03;W13-F04;W13-F07
+S078,https://help.servicetitan.com/v1/docs/run-job-costing-reports,Run job costing reports,servicetitan,200,verified,official_vendor_docs,help.servicetitan.com,W13-F05;W13-F06
+S079,https://www.servicetitan.com/industries/electrical-software/inventory,Electrical Inventory Software | ServiceTitan,servicetitan,200,verified,official_vendor,servicetitan.com,W13-F08;W13-R2-F10
+S080,https://www.servicetitan.com/features/job-costing-software,Job Costing Software | ServiceTitan,servicetitan,200,verified,official_vendor,servicetitan.com,W13-F10
+S081,https://rkrattsdb.gov.se/SFSdoc/08/080486.PDF,,sweden_official,200,verified,regulatory,rkrattsdb.gov.se (Regeringskansliet),W14-F01;W14-F02;W14-F03
+S082,https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/rattslig-grund/samtycke,Samtycke som rättslig grund | IMY,sweden_official,200,verified,regulatory,IMY (Integritetsskyddsmyndigheten),W14-F04;W14-F05;W14-F06
+S083,https://www.imy.se/verksamhet/dataskydd/dataskydd-pa-olika-omraden/foretag,Företags hantering av personuppgifter | IMY,sweden_official,200,verified,regulatory,IMY (Integritetsskyddsmyndigheten),W14-F07;W14-F08
+S084,https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/rattslig-grund,Rättslig grund för ­behandling av personuppgifter | IMY,sweden_official,200,verified,regulatory,IMY (Integritetsskyddsmyndigheten);imy.se,W14-F09;W10-R2-F10
+S085,https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=SV,Förordning - 2016/679 - SV - GDPR - EUR-Lex,eur-lex.europa.eu,200,verified,regulatory,EUR-Lex (EU);eur-lex.europa.eu,W14-F10;W14-R2-F04
+S086,https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2022482-om-elektronisk-kommunikation_sfs-2022-482/,Lag (2022:482) om elektronisk kommunikation | Sveriges riksdag,sweden_official,200,verified,regulatory,Sveriges riksdag;riksdagen.se,W14-F11;W14-R2-F07
+S087,https://elsakerhetsverket.se/,Elsäkerhetsverket,sweden_official,200,partial,regulatory,Elsäkerhetsverket,W14-F13
+S088,https://www.sec.gov/Archives/edgar/data/1638826/000163882626000009/ttan-ex99_1.htm,EX-99.1,sec.gov,200,verified,public_filing,U.S. SEC (EDGAR),W15-F01;W15-F02;W15-F05;W15-F13
+S089,https://www.sec.gov/Archives/edgar/data/1638826/000163882626000028/ttan-20260131.htm,10-K,sec.gov,200,verified,public_filing,U.S. SEC (EDGAR);sec.gov,W15-F03;W15-F04;W15-F06;W15-R2-F01;W15-R2-F02;W15-R2-F03;W15-R2-F04;W15-R2-F05
+S090,https://investors.servicetitan.com/static-files/2d4baa85-6a88-42aa-8802-2433a7944409,,servicetitan,,verified_search_annotation,official_vendor,ServiceTitan Investor Relations,W15-F07
+S091,https://www.sec.gov/Archives/edgar/data/1638826/000119312524277099/d577298d424b4.htm,424B4,sec.gov,200,verified,public_filing,U.S. SEC (EDGAR),W15-F08
+S092,https://www.sec.gov/Archives/edgar/data/1638826/000095017025048834/ttan-20250131.htm,10-K,sec.gov,200,verified,public_filing,U.S. SEC (EDGAR),W15-F09
+S093,https://www.rfp.wiki/crm-marketing/field-service-management/housecall-pro/servicetitan,Housecall Pro vs ServiceTitan (2027): Data‑driven comparison,rfp.wiki,200,verified,independent,rfp.wiki,W15-F10;W15-F11;W15-F12
+S094,https://www.accounted.se/llms.txt,,accounted,200,verified,official_vendor_docs,accounted.se,W16-F01;W16-F02
+S095,https://www.accounted.se/priser,Priser & funktionalitet · Accounted,accounted,200,verified,official_vendor_pricing,accounted.se,W16-F03
+S096,https://www.accounted.se/byraer,Bokföringsprogram för byråer · white-label · Accounted,accounted,200,partial,official_vendor_pricing,accounted.se,W16-F04
+S097,https://nonox.app/,"Gratis alternativ till Fortnox – NONOX, bokföring med öppen källkod",nonox,200,verified,official_vendor_pricing,nonox.app,W16-F05;W16-F06
+S098,https://openconstructionerp.com/,"OpenConstructionERP - open-source construction ERP: estimates, BIM, BOQ, tenders",openconstructionerp,200,verified,official_vendor,openconstructionerp.com,W16-F07
+S099,https://trafft.com/open-source-business-software,Open Source Business Software: Not All Licenses Are Equal,trafft.com,200,verified,community,trafft.com,W16-F08
+S100,https://bitculled.com/insights/open-source-vs-proprietary-business-software,bitculled.com | 522: Connection timed out,bitculled.com,522,verified_search_annotation,community,bitculled.com,W16-F09
+S101,https://siax.io/en/open-source,"Open source alternatives, run in Sweden and the EU | SIAX",siax.io,200,verified,community,siax.io,W16-F10
+S102,https://help.gohighlevel.com/support/solutions/articles/48001060529-highlevel-api-documentation,HighLevel API Documentation : HighLevel Support Portal,gohighlevel,200,verified,official_vendor_docs,help.gohighlevel.com,W03-R2-F01;W03-R2-F02;W03-R2-F03;W03-R2-F04
+S103,https://marketplace.gohighlevel.com/docs/index.html,HighLevel API Documentation - Developer Portal | HighLevel API,gohighlevel,200,verified,official_vendor_docs,marketplace.gohighlevel.com,W03-R2-F05
+S104,https://www.gohighlevel.com/data-processing-agreement,Data Processing Agreement | HighLevel,gohighlevel,200,verified,official_vendor,gohighlevel.com,W03-R2-F06
+S105,https://help.installer.com/payments/how-the-customer-pays,How the customer pays · Installer.com Help,help.installer.com,200,verified,official_vendor_docs,help.installer.com,W04-R2-F05;W04-R2-F06;W04-R2-F07
+S106,https://stripe.com/en-se/payment-method/swish,Accept Swish Payments | Stripe,stripe,200,verified,official_vendor_docs,stripe.com,W04-R2-F08;W04-R2-F12
+S107,https://ideas.gohighlevel.com/invoice/p/integration-with-nordic-payment-providers-vipps-swish-mobilepay-bankid-netgiro,"✅ Integration with Nordic Payment Providers (Vipps, Swish, MobilePay, BankID, Netgíró) | Payments | HighLevel",gohighlevel,200,verified,community,ideas.gohighlevel.com,W04-R2-F10
+S108,https://developers.google.com/my-business/content/limits,Google Business Profile APIs  |  Google for Developers,google,200,verified,official_vendor_docs,developers.google.com,W05-R2-F01;W05-R2-F08
+S109,https://eur-lex.europa.eu/eli/dir/2019/2161/oj,Directive - 2019/2161 - EN - omnibus directive - EUR-Lex,eur-lex.europa.eu,200,verified,regulatory,eur-lex.europa.eu,W05-R2-F10
+S110,https://www.konsumentverket.se/,Konsumentverket,sweden_official,200,partial,regulatory,konsumentverket.se,W05-R2-F11
+S111,https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing,Pricing on the WhatsApp Business Platform | Meta for Developers,facebook,200,verified,official_vendor_docs,developers.facebook.com,W06-R2-F01
+S112,https://www.twilio.com/en-us/guidelines/se/sms,Sweden: SMS Guidelines | Twilio,twilio,200,verified,official_vendor_docs,twilio.com,W06-R2-F02
+S113,https://help.housecallpro.com/en/articles/8250319-understanding-a2p-10dlc-a-comprehensive-guide,Understanding A2P 10DLC: A Comprehensive Guide | Housecall Pro Help Center,housecallpro,200,verified,official_vendor_docs,help.housecallpro.com,W06-R2-F04
+S114,https://corp-backend.brevo.com/wp-content/uploads/2025/05/BREVO_Additional-Terms-Marketing-Platform-Messaging-API-150525.pdf,,brevo,200,verified,official_vendor_pricing,brevo.com,W06-R2-F05
+S115,https://eur-lex.europa.eu/eli/dir/2002/58/oj,Directive - 2002/58 - EN - eprivacy directive - EUR-Lex,eur-lex.europa.eu,200,verified,regulatory,eur-lex.europa.eu,W06-R2-F06
+S116,https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/marknadsforingslag-2008486_sfs-2008-486/,Marknadsföringslag (2008:486) | Sveriges riksdag,sweden_official,200,partial,regulatory,lagen.nu;riksdagen.se,W06-R2-F08;W10-R2-F09
+S117,https://github.com/mautic/mautic,GitHub - mautic/mautic: Mautic: Open Source Marketing Automation Software. · GitHub,github,200,verified,oss_repo,github.com,W06-R2-F09;W10-R2-F13
+S118,https://github.com/gitroomhq/postiz-app,GitHub - gitroomhq/postiz-app: 📨 The ultimate agentic social media scheduling tool 🤖 · GitHub,github,200,verified,oss_repo,github.com,W06-R2-F10;W10-R2-F14;W16-R2-F09;W16-R2-F12
+S119,https://data.arbetsformedlingen.se/dataservice/direct-transferred-job-posting-api,Direct Transferred Job Posting | Öppna data från Arbetsförmedlingen,sweden_official,200,partial,regulatory,data.arbetsformedlingen.se,W09-R2-F04
+S120,https://learn.microsoft.com/en-us/linkedin/talent/job-postings/api/overview?view=li-lts-2025-04,Job Posting API Overview - LinkedIn | Microsoft Learn,learn.microsoft.com,200,verified,official_vendor_docs,learn.microsoft.com,W09-R2-F05;W09-R2-F06
+S121,https://learn.microsoft.com/en-us/linkedin/talent/premium-job-posting?view=li-lts-2026-03,Premium Job Posting Overview - LinkedIn | Microsoft Learn,learn.microsoft.com,200,verified,official_vendor_docs,learn.microsoft.com,W09-R2-F07
+S122,https://elsakerhetsverket.se/yrkespersoner/registrera-ditt-elforetag/sa-registrerar-du-ditt-elforetag,Så registrerar du ditt elföretag | Elsäkerhetsverket,sweden_official,200,verified,regulatory,elsakerhetsverket.se,W09-R2-F08;W14-R2-F01
+S123,https://id06.se/,ID06 – för trygg och transparent arbetsplats,id06.se,200,partial,regulatory,id06.se,W09-R2-F09;W14-R2-F05
+S124,https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/diskrimineringslag-2008567_sfs-2008-567/,Diskrimineringslag (2008:567) | Sveriges riksdag,sweden_official,200,partial,regulatory,do.se,W09-R2-F10
+S125,https://www.imy.se/verksamhet/dataskydd,Dataskydd för verksamheter | IMY,sweden_official,200,partial,regulatory,imy.se,W09-R2-F11
+S126,https://github.com/speedyapply/JobSpy,"GitHub - speedyapply/JobSpy: Jobs scraper library for LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Naukri, HelloWork, Bayt & BDJobs · GitHub",github,200,verified,oss_repo,github.com,W09-R2-F12
+S127,https://hbv.se/for-leverantorer/,För leverantörer - HBV,hbv.se,200,verified,official_vendor,hbv.se,W10-R2-F03
+S128,https://licitera.se/utvecklare,För utvecklare | Licitera,licitera.se,200,verified,official_vendor_docs,licitera.se,W10-R2-F04;W10-R2-F05
+S129,https://www.byggfakta.com/sv/produkter/tender,Byggfakta Tender - offentliga upphandlingar med AI,byggfakta.com,200,verified,official_vendor,byggfakta.com,W10-R2-F06
+S130,https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20161145-om-offentlig-upphandling_sfs-2016-1145/,Lag (2016:1145) om offentlig upphandling | Sveriges riksdag,sweden_official,200,partial,regulatory,lagen.nu,W10-R2-F08
+S131,https://support.google.com/mail/answer/81126?visit_id=639333328620512504-4292507865&rd=1,Email sender guidelines - Gmail Help,google,200,verified,official_vendor_docs,support.google.com,W10-R2-F11
+S132,https://github.com/twentyhq/twenty,"GitHub - twentyhq/twenty: The open alternative to Salesforce, designed for AI. · GitHub",github,200,verified,oss_repo,github.com,W10-R2-F12
+S133,https://docs.higgsfield.ai/docs/models/ads-studio/generate,Ads Studio — Generate ads API - Higgsfield API Docs,higgsfield,200,verified,official_vendor_docs;official_vendor_pricing,docs.higgsfield.ai,W11-R2-F01;W11-R2-F02
+S134,https://developers.facebook.com/docs/marketing-api/overview,Error,facebook,400,verified_search_annotation,official_vendor_docs,developers.facebook.com,W11-R2-F03
+S135,https://developers.facebook.com/docs/marketing-api/get-started/authorization,Error,facebook,400,unverified,official_vendor_docs,developers.facebook.com,W11-R2-F04
+S136,https://www.gohighlevel.com,GoHighLevel - It's time to take your Agency to the Next Level,gohighlevel,200,verified,official_vendor,gohighlevel.com,W11-R2-F09
+S137,https://github.com/googleads/google-ads-python,GitHub - googleads/google-ads-python: Google Ads API Client Library for Python · GitHub,github,200,verified,oss_repo,github.com,W11-R2-F10
+S138,https://github.com/meta/facebook-python-business-sdk,GitHub - meta/facebook-python-business-sdk: Python SDK for Meta Marketing APIs · GitHub,github,200,verified,oss_repo,github.com,W11-R2-F11
+S139,https://developers.google.com/tag-platform/security/guides/consent,Set up consent mode on websites  |  Tag Platform  |  Google for Developers,google,200,verified,official_vendor_docs,developers.google.com,W11-R2-F12
+S140,https://api.fortnox.se/apidocs,Fortnox API,fortnox,200,verified,official_vendor_docs,api.fortnox.se,W12-R2-F01;W12-R2-F02;W12-R2-F03;W12-R2-F04
+S141,https://www.fortnox.se/developer,Let's build our business together,fortnox,200,verified,official_vendor,fortnox.se,W12-R2-F05
+S142,https://www7.skatteverket.se/portal/apier-och-oppna-data/utvecklarportalen,API:er och öppna data | Skatteverket,sweden_official,200,verified,regulatory,skatteverket.se,W12-R2-F06;W12-R2-F07;W12-R2-F08
+S143,https://www.skatteverket.se/foretag/etjansterochblanketter/allaetjanster/schemalagerxml.4.dfe345a107ebcc9baf80006452.html,"Skatteverkets schemalager (XML)
+ | Skatteverket",sweden_official,200,verified,regulatory,skatteverket.se,W12-R2-F09
+S144,https://totaltid.se/funktioner/edi,EDI följesedlar från el- och VVS-grossisten | Totaltid,totaltid.se,200,verified,official_vendor,totaltid.se,W13-R2-F03;W13-R2-F04;W13-R2-F05;W13-R2-F06;W13-R2-F11
+S145,https://www.softone.se/om-oss/edi-och-grossistsamarbeten/,EDI och grossistsamarbeten | SoftOne,softone.se,200,verified,official_vendor,softone.se,W13-R2-F07;W13-R2-F08
+S146,https://mowin.com/sv/grossister,Grossister och EDI — automatiska prislistor i Mowin - Mowin,mowin.com,200,verified,official_vendor,mowin.com,W13-R2-F09;W13-R2-F12
+S147,https://elsakerhetsverket.se/yrkespersoner/krav-for-elinstallationsforetag/elinstallator-for-regelefterlevnad,Elinstallatör för regelefterlevnad | Elsäkerhetsverket,sweden_official,200,verified,regulatory,elsakerhetsverket.se,W14-R2-F02
+S148,https://www.imy.se/verksamhet/dataskydd/det-har-galler-enligt-gdpr/introduktion-till-gdpr/dataskyddsforordningen-i-fulltext,Dataskydds­förordningen i fulltext | IMY,sweden_official,200,verified,regulatory,imy.se,W14-R2-F03
+S149,https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/,Brottsbalk (1962:700) | Sveriges riksdag,sweden_official,200,partial,regulatory,riksdagen.se,W14-R2-F06
+S150,https://www.skatteverket.se/privat/skatter/arbeteochinkomst/skattereduktioner/rotarbete.4.2cf1b5cd163796a5c8b4295.html,"Personal identity numbers 
+ | Skatteverket",sweden_official,200,partial,regulatory,skatteverket.se,W14-R2-F08
+S151,https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik,"Grön teknik - Privat
+ | Skatteverket",sweden_official,200,partial,regulatory,skatteverket.se,W14-R2-F09
+S152,https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/bokforingslag-19991078_sfs-1999-1078/,Bokföringslag (1999:1078) | Sveriges riksdag,sweden_official,200,partial,regulatory,riksdagen.se,W14-R2-F10
+S153,https://www.bankid.com/,BankID,bankid.com,200,partial,regulatory,bankid.com,W14-R2-F11
+S154,https://eur-lex.europa.eu/eli/reg/2024/1689/oj,Regulation - EU - 2024/1689 - EN - EUR-Lex,eur-lex.europa.eu,200,verified,regulatory,eur-lex.europa.eu,W14-R2-F12
+S155,https://www.capterra.com/compare/140363-150053/HouseCall-Pro-vs-ServiceTitan,Security Check,capterra.com,403,verified_search_annotation,independent,capterra.com,W15-R2-F06;W15-R2-F09
+S156,https://www.g2.com/compare/housecall-pro-vs-servicetitan,g2.com,g2.com,403,verified_search_annotation,independent,g2.com,W15-R2-F07;W15-R2-F10
+S157,https://vendor.g2.com/vendors/servicetitan/servicetitan,G2 Vendor Directory,vendor.g2.com,200,verified,independent,g2.com,W15-R2-F08
+S158,https://www.accounted.se/utvecklare,accounted för utvecklare · REST + MCP-server,accounted,200,verified,official_vendor_docs,accounted.se,W16-R2-F01;W16-R2-F02;W16-R2-F03
+S159,https://github.com/jviars/crewtavo,"GitHub - jviars/crewtavo: Free, open-source field service software (FSM) and Jobber alternative for lawn care, landscaping, roofing, paving, cleaning and HVAC: quotes, satellite measuring, scheduling, a crew app, invoicing and a client portal. Self-hosted, with one-click Railway deploy. · GitHub",github,200,verified,oss_repo,github.com,W16-R2-F04;W16-R2-F05;W16-R2-F08
+S160,https://github.com/gosom/google-maps-scraper,"GitHub - gosom/google-maps-scraper: Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server. · GitHub",github,200,verified,oss_repo,github.com,W16-R2-F06
+S161,https://github.com/bigcapitalhq/bigcapital,"GitHub - bigcapitalhq/bigcapital: 💵 Independent financial accounting with intelligent reporting, alternative to Quickbooks, Xero, Wave. · GitHub",github,200,verified,oss_repo,github.com,W16-R2-F07
+S162,https://github.com/livekit/agents,GitHub - livekit/agents: A framework for building realtime voice AI agents 🤖🎙️📹 · GitHub,github,200,verified,oss_repo,github.com,W16-R2-F10
+S163,https://github.com/reinterpretcat/vrp,GitHub - reinterpretcat/vrp: A Vehicle Routing Problem solver · GitHub,github,200,partial,oss_repo,github.com,W16-R2-F11

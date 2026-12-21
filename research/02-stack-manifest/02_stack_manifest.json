@@ -1,0 +1,4322 @@
+{
+  "schema": "anvil.swarm_beta.stack_manifest.v1",
+  "title": "ANVIL OS — OSS Stack Manifest (Swarm Beta)",
+  "generated_at": "2026-12-20T02:43:20.841833+00:00",
+  "task": "ANV-36 — Swarm Beta: curate ANVIL OS stack manifest with 16 DeepSwarm agents",
+  "scope": "Public OSS discovery and curation only. Defensive/public-data security only. No glue code, deployment or outreach.",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "swarm": {
+    "command": "/deepswarm Curate ANVIL OS stack manifest with 16 DeepSeek Flash workers",
+    "workers_launched": 16,
+    "workers_completed": 16,
+    "workers_failed": 0,
+    "total_llm_calls": 59,
+    "elapsed_seconds": 485.8,
+    "sum_worker_call_seconds": 833.4,
+    "cost_usd": 0.068958,
+    "spend_cap_usd": 2.5,
+    "tokens": 297203,
+    "errors": {
+      "total": 14,
+      "recovered": 14,
+      "unrecovered": 0,
+      "note": "All 14 errors were round-1 JSON parse failures/truncations caused by reasoning tokens hitting max_tokens; every affected worker was retried with a 12k max_tokens and all 16 workers produced valid round-1 output. 0 worker failures.",
+      "by_worker_stage": {
+        "W01:round1:json_parse_failed": 1,
+        "W03:round1:json_parse_failed": 1,
+        "W05:round1:json_parse_failed": 1,
+        "W04:round1:json_parse_failed": 1,
+        "W02:round1:json_parse_failed": 1,
+        "W01:round1_retry:json_parse_failed": 1,
+        "W03:round1_retry:json_parse_failed": 1,
+        "W11:round1:json_parse_failed": 1,
+        "W05:round1_retry:json_parse_failed": 1,
+        "W04:round1_retry:json_parse_failed": 1,
+        "W02:round1_retry:json_parse_failed": 1,
+        "W16:round1:json_parse_failed": 1,
+        "W14:round1:json_parse_failed": 1,
+        "W16:round1_retry:json_parse_failed": 1
+      }
+    },
+    "stages": {
+      "round1": {
+        "calls": 28,
+        "errors": 8,
+        "cost_usd": 0.032516
+      },
+      "round1_retry": {
+        "calls": 8,
+        "errors": 6,
+        "cost_usd": 0.005895
+      },
+      "round2": {
+        "calls": 16,
+        "errors": 0,
+        "cost_usd": 0.021271
+      },
+      "round3_cat1": {
+        "calls": 1,
+        "errors": 0,
+        "cost_usd": 0.000893
+      },
+      "round3_cat2": {
+        "calls": 1,
+        "errors": 0,
+        "cost_usd": 0.00194
+      },
+      "round3_cat4": {
+        "calls": 1,
+        "errors": 0,
+        "cost_usd": 0.001994
+      },
+      "round3_cat3": {
+        "calls": 1,
+        "errors": 0,
+        "cost_usd": 0.000847
+      },
+      "round3_cat7": {
+        "calls": 1,
+        "errors": 0,
+        "cost_usd": 0.001329
+      },
+      "round3_cat6": {
+        "calls": 1,
+        "errors": 0,
+        "cost_usd": 0.001584
+      },
+      "round3_cat5": {
+        "calls": 1,
+        "errors": 0,
+        "cost_usd": 0.000688
+      }
+    },
+    "per_worker": {
+      "W01": {
+        "calls": 5,
+        "tokens": 19392,
+        "cost_usd": 0.004368,
+        "errors": 2
+      },
+      "W02": {
+        "calls": 4,
+        "tokens": 20703,
+        "cost_usd": 0.005791,
+        "errors": 2
+      },
+      "W03": {
+        "calls": 5,
+        "tokens": 23531,
+        "cost_usd": 0.00628,
+        "errors": 2
+      },
+      "W04": {
+        "calls": 5,
+        "tokens": 30867,
+        "cost_usd": 0.004929,
+        "errors": 2
+      },
+      "W05": {
+        "calls": 5,
+        "tokens": 21832,
+        "cost_usd": 0.004969,
+        "errors": 2
+      },
+      "W06": {
+        "calls": 3,
+        "tokens": 12486,
+        "cost_usd": 0.004542,
+        "errors": 0
+      },
+      "W07": {
+        "calls": 3,
+        "tokens": 19511,
+        "cost_usd": 0.004286,
+        "errors": 0
+      },
+      "W08": {
+        "calls": 3,
+        "tokens": 13010,
+        "cost_usd": 0.002182,
+        "errors": 0
+      },
+      "W09": {
+        "calls": 4,
+        "tokens": 21257,
+        "cost_usd": 0.002513,
+        "errors": 0
+      },
+      "W10": {
+        "calls": 2,
+        "tokens": 10576,
+        "cost_usd": 0.001538,
+        "errors": 0
+      },
+      "W11": {
+        "calls": 5,
+        "tokens": 23726,
+        "cost_usd": 0.00655,
+        "errors": 1
+      },
+      "W12": {
+        "calls": 3,
+        "tokens": 14163,
+        "cost_usd": 0.003341,
+        "errors": 0
+      },
+      "W13": {
+        "calls": 3,
+        "tokens": 13640,
+        "cost_usd": 0.003566,
+        "errors": 0
+      },
+      "W14": {
+        "calls": 3,
+        "tokens": 12650,
+        "cost_usd": 0.002807,
+        "errors": 1
+      },
+      "W15": {
+        "calls": 2,
+        "tokens": 14181,
+        "cost_usd": 0.004054,
+        "errors": 0
+      },
+      "W16": {
+        "calls": 4,
+        "tokens": 25678,
+        "cost_usd": 0.007243,
+        "errors": 2
+      }
+    }
+  },
+  "discovery_sources": {
+    "github_repos_verified_via_api": 350,
+    "unique_repo_candidates_round2": 288,
+    "readmes_fetched": 292,
+    "github_search_queries_executed": 46,
+    "registry_queries": {
+      "crates_queries": 15,
+      "crates_exact_lookups": 10,
+      "npm_queries": 8,
+      "npm_exact_lookups": 13,
+      "huggingface_search_queries": 14,
+      "huggingface_api_lookups": 19
+    },
+    "note": "GitHub metadata/licenses/stars/activity verified via authenticated GitHub REST API; READMEs fetched from GitHub; npm/crates.io/Hugging Face metadata verified via their public APIs. No model guesses counted as verified entries."
+  },
+  "category_summary": [
+    {
+      "category_id": 1,
+      "category": "Geospatial Power Grid & City Infrastructure",
+      "lead_worker": "W01",
+      "entry_count": 5,
+      "repo_names": [
+        "openinframap/openinframap",
+        "open-energy-transition/MapYourGrid",
+        "PyPSA/PyPSA",
+        "e2nIEE/pandapower",
+        "CesiumGS/cesium"
+      ]
+    },
+    {
+      "category_id": 2,
+      "category": "Zero-Cost Lead, Maps & Talent Scrapers (MCP-Ready)",
+      "lead_worker": "W03",
+      "entry_count": 5,
+      "repo_names": [
+        "gosom/google-maps-scraper",
+        "firecrawl/firecrawl-mcp-server",
+        "spider-rs/spider",
+        "speedyapply/JobSpy",
+        "gocolly/colly"
+      ]
+    },
+    {
+      "category_id": 3,
+      "category": "Pure-Rust Embedded Graph + Vector Databases",
+      "lead_worker": "W05",
+      "entry_count": 5,
+      "repo_names": [
+        "GrafeoDB/grafeo",
+        "bhensley5/overgraph",
+        "petgraph/petgraph",
+        "lancedb/lancedb",
+        "duckdb/duckdb-spatial"
+      ]
+    },
+    {
+      "category_id": 4,
+      "category": "Always-On Agent Swarm & Task Orchestration",
+      "lead_worker": "W07",
+      "entry_count": 5,
+      "repo_names": [
+        "paperclipai/paperclip",
+        "NousResearch/hermes-agent",
+        "agentgateway/agentgateway",
+        "windmill-labs/windmill",
+        "microsoft/playwright-mcp"
+      ]
+    },
+    {
+      "category_id": 5,
+      "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+      "lead_worker": "W09",
+      "entry_count": 5,
+      "repo_names": [
+        "livekit/agents",
+        "pipecat-ai/pipecat",
+        "livekit/livekit",
+        "webrtc-rs/webrtc",
+        "elevenlabs/elevenlabs-python"
+      ]
+    },
+    {
+      "category_id": 6,
+      "category": "Outbound, Ads, Content & Review Loops",
+      "lead_worker": "W11",
+      "entry_count": 5,
+      "repo_names": [
+        "gitroomhq/postiz-app",
+        "ethanplusai/sellbird",
+        "twentyhq/twenty",
+        "mautic/mautic",
+        "reacherhq/check-if-email-exists"
+      ]
+    },
+    {
+      "category_id": 7,
+      "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+      "lead_worker": "W13",
+      "entry_count": 5,
+      "repo_names": [
+        "reinterpretcat/vrp",
+        "Project-OSRM/osrm-backend",
+        "chromedp/chromedp",
+        "iamvishnusankar/next-sitemap",
+        "bigcapitalhq/bigcapital"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "category": "Geospatial Power Grid & City Infrastructure",
+      "category_id": 1,
+      "repo_name": "openinframap/openinframap",
+      "github_url": "https://github.com/openinframap/openinframap",
+      "language": "TypeScript",
+      "license": "BSD-3-Clause",
+      "approx_stars": 721,
+      "mcp_or_api_ready": "No — public/self-hostable web map for OSM infrastructure; no MCP server or documented REST API.",
+      "exact_role_in_anvil_os": "Replaces ServiceTitan's static service-area map with a self-hostable OSM transmission-line, pylon and substation map layer for grid asset context.",
+      "larp_factor": 5,
+      "verification": {
+        "stars_verified": 721,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "BSD-3-Clause",
+        "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+        "license_note": "GitHub API: BSD-3-Clause.",
+        "last_push": "2026-12-17T13:00:20Z",
+        "days_since_last_push": 2,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: GitHub topics: gis, imposm3, infrastructure, postgis, tegola (OSM map stack)",
+          "README evidence: README: main repo for Open Infrastructure Map; high-level description only"
+        ],
+        "cost": "Free self-host (BSD-3-Clause); public map free; no paid tier documented.",
+        "latency_claim": "No latency/throughput claim in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/openinframap/openinframap"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/openinframap/openinframap"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/openinframap/openinframap/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "No MCP or REST API documented in README (README is only ~1.5 KB and links out)",
+          "Tile/Overpass query path and hosting requirements not documented in README",
+          "OSM infrastructure tag completeness and update cadence unverified",
+          "No benchmark or performance data"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W01",
+        "workers": [
+          "W01"
+        ],
+        "named_seed": true
+      }
+    },
+    {
+      "category": "Geospatial Power Grid & City Infrastructure",
+      "category_id": 1,
+      "repo_name": "open-energy-transition/MapYourGrid",
+      "github_url": "https://github.com/open-energy-transition/MapYourGrid",
+      "language": "JavaScript",
+      "license": "CC-BY-4.0",
+      "approx_stars": 103,
+      "mcp_or_api_ready": "No — campaign website repo linking OSM grid-mapping tools; no MCP server or API.",
+      "exact_role_in_anvil_os": "Replaces paid grid-data vendor research with an open OSM grid-mapping campaign and tooling index for territory-expansion context — not a solver.",
+      "larp_factor": 2,
+      "verification": {
+        "stars_verified": 103,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "CC-BY-4.0",
+        "license_name": "Creative Commons Attribution 4.0 International",
+        "license_note": "GitHub API: CC-BY-4.0; canonical redirect verified via GitHub API.",
+        "last_push": "2026-12-10T12:52:05Z",
+        "days_since_last_push": 9,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: 'repository of the MapYourGrid website'",
+          "README evidence: README links OSM tooling: color-my-grid, osm-grid-definition, and MapCSS files for electrical transmission mapping"
+        ],
+        "cost": "Free website/content (CC-BY-4.0); no paid tier; linked OSM tools have their own licenses.",
+        "latency_claim": "No latency/performance claim in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/open-energy-transition/MapYourGrid"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/open-energy-transition/MapYourGrid"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/open-energy-transition/MapYourGrid/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "Named seed open-energy-transition/Oh-my-Grid redirects here; GitHub returns canonical MapYourGrid",
+          "Repo is a website/campaign, not a grid simulation or extraction engine",
+          "No MCP/API/CLI documented",
+          "CC-BY-4.0 is a content license; code licensing of linked tools not checked here"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W01",
+        "workers": [
+          "W01"
+        ],
+        "named_seed": true
+      }
+    },
+    {
+      "category": "Geospatial Power Grid & City Infrastructure",
+      "category_id": 1,
+      "repo_name": "PyPSA/PyPSA",
+      "github_url": "https://github.com/PyPSA/PyPSA",
+      "language": "Python",
+      "license": "MIT",
+      "approx_stars": 2295,
+      "mcp_or_api_ready": "Yes — documented Python library API (PyPI/conda); no MCP server or REST service.",
+      "exact_role_in_anvil_os": "Replaces spreadsheet-level capacity planning and load-flow guesswork with scriptable power-system optimisation for feeder and microgrid planning.",
+      "larp_factor": 6,
+      "verification": {
+        "stars_verified": 2295,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "MIT",
+        "license_name": "MIT License",
+        "license_note": "GitHub API: MIT.",
+        "last_push": "2026-12-18T18:43:12Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: installation via pip/conda and API reference docs",
+          "README evidence: Python library interface; no MCP/REST"
+        ],
+        "cost": "Free self-host (MIT); solver dependencies and compute costs borne by operator.",
+        "latency_claim": "No solve-time or latency figure in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/PyPSA/PyPSA"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/PyPSA/PyPSA"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/PyPSA/PyPSA/blob/master/README.md"
+          }
+        ],
+        "gaps": [
+          "No MCP or REST server; Python integration required",
+          "Solver backend requirements and example-dataset licenses unverified",
+          "No solve-time benchmark in README",
+          "No ServiceTitan/GoHighLevel connector"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W01",
+        "workers": [
+          "W01"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Geospatial Power Grid & City Infrastructure",
+      "category_id": 1,
+      "repo_name": "e2nIEE/pandapower",
+      "github_url": "https://github.com/e2nIEE/pandapower",
+      "language": "Python",
+      "license": "BSD-3-Clause (LICENSE; API reports Other)",
+      "approx_stars": 1353,
+      "mcp_or_api_ready": "Yes — Python library API (PyPI, ReadTheDocs); no MCP server or REST service.",
+      "exact_role_in_anvil_os": "Replaces manual voltage-drop and short-circuit spreadsheets with a scriptable distribution-network load-flow and state-estimation engine.",
+      "larp_factor": 5,
+      "verification": {
+        "stars_verified": 1353,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "NOASSERTION",
+        "license_name": "Other",
+        "license_note": "LICENSE file probe: BSD 3-Clause (Copyright 2016-2026 University of Kassel / Fraunhofer IEE). GitHub API: Other/NOASSERTION.",
+        "last_push": "2026-12-18T13:18:33Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: PyPI package, ReadTheDocs documentation, BSD-3 license badge",
+          "README evidence: Python library interface; no MCP/REST"
+        ],
+        "cost": "Free self-host (BSD-3-Clause); no paid tier; compute borne by operator.",
+        "latency_claim": "No runtime/latency figure in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/e2nIEE/pandapower"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/e2nIEE/pandapower"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/e2nIEE/pandapower/blob/develop/README.rst"
+          }
+        ],
+        "gaps": [
+          "GitHub API license field is Other/NOASSERTION while LICENSE file is BSD-3-Clause",
+          "Named seed example 'pandapower' resolves to e2nIEE/pandapower (pandapower/pandapower is 404)",
+          "No MCP/REST",
+          "No benchmark data in README snippet"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W01",
+        "workers": [],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Geospatial Power Grid & City Infrastructure",
+      "category_id": 1,
+      "repo_name": "CesiumGS/cesium",
+      "github_url": "https://github.com/CesiumGS/cesium",
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "approx_stars": 16091,
+      "mcp_or_api_ready": "Yes — JavaScript SDK/library (npm `cesium`) plus 3D Tiles/REST tile services; no MCP server.",
+      "exact_role_in_anvil_os": "Replaces ServiceTitan's flat 2D map widget with a WebGL 3D globe for building extrusions, grid assets and outage overlays.",
+      "larp_factor": 8,
+      "verification": {
+        "stars_verified": 16091,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "Apache-2.0",
+        "license_name": "Apache License 2.0",
+        "license_note": "GitHub API: Apache-2.0.",
+        "last_push": "2026-12-18T22:37:27Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: npm package `cesium`, engine/data/widgets APIs",
+          "README evidence: NPM/library SDK; optional Cesium ion services"
+        ],
+        "cost": "Free library (Apache-2.0); Cesium ion hosted assets/imagery are paid optional (pricing unverified).",
+        "latency_claim": "README mentions WebGL hardware acceleration without a numeric frame-rate/latency benchmark.",
+        "latency_status": "unverified_vendor_claim",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/CesiumGS/cesium"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/CesiumGS/cesium"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/CesiumGS/cesium/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "No MCP",
+          "Cesium ion hosted assets/imagery pricing unverified",
+          "WebGL performance on low-end field tablets unverified",
+          "No building-extrusion benchmark"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W01",
+        "workers": [
+          "W02"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Zero-Cost Lead, Maps & Talent Scrapers (MCP-Ready)",
+      "category_id": 2,
+      "repo_name": "gosom/google-maps-scraper",
+      "github_url": "https://github.com/gosom/google-maps-scraper",
+      "language": "Go",
+      "license": "MIT",
+      "approx_stars": 8853,
+      "mcp_or_api_ready": "Yes — MCP server, REST API, CLI, web UI and Docker; README documents MCP and agent skills.",
+      "exact_role_in_anvil_os": "Replaces ServiceTitan/GoHighLevel local lead-list sourcing with self-hosted Google Maps business name, phone, website and rating exports via CLI, REST or MCP.",
+      "larp_factor": 8,
+      "verification": {
+        "stars_verified": 8853,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "MIT",
+        "license_name": "MIT License",
+        "license_note": "GitHub API: MIT.",
+        "last_push": "2026-12-04T17:52:23Z",
+        "days_since_last_push": 15,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README nav: Quick start, MCP server, Agent skill, Modes, Docker; desc confirms CLI/Web UI/REST API",
+          "README evidence: Website email extraction available with 'extract emails' option"
+        ],
+        "cost": "Free self-host (MIT); optional proxies/sponsors may cost; hosted pricing unverified.",
+        "latency_claim": "No numeric latency benchmark in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/gosom/google-maps-scraper"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/gosom/google-maps-scraper"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/gosom/google-maps-scraper/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "Google Maps ToS/scraping legality and anti-block behavior unverified",
+          "MCP auth/setup details not verified here",
+          "Proxy/hosted costs unverified",
+          "No numeric latency benchmark"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W03",
+        "workers": [
+          "W03"
+        ],
+        "named_seed": true
+      }
+    },
+    {
+      "category": "Zero-Cost Lead, Maps & Talent Scrapers (MCP-Ready)",
+      "category_id": 2,
+      "repo_name": "firecrawl/firecrawl-mcp-server",
+      "github_url": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "language": "JavaScript",
+      "license": "MIT (server; core Firecrawl AGPL-3.0)",
+      "approx_stars": 8105,
+      "mcp_or_api_ready": "Yes — official MCP server (`firecrawl-mcp` on npm) with REST/CLI/SDK; needs Firecrawl API key or self-hosted core.",
+      "exact_role_in_anvil_os": "Replaces GoHighLevel lead-form/manual web capture with an MCP-callable search, scrape, crawl and map layer for contractor prospect sites.",
+      "larp_factor": 7,
+      "verification": {
+        "stars_verified": 8105,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "MIT",
+        "license_name": "MIT License",
+        "license_note": "GitHub API: MIT; core Firecrawl repo is AGPL-3.0.",
+        "last_push": "2026-12-19T16:33:20Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: MCP server for search, scrape, crawl, map; config supports `firecrawl_api_url` for self-hosted instance",
+          "README evidence: npm `firecrawl-mcp` verified v3.46.0 MIT"
+        ],
+        "cost": "MCP server MIT; Firecrawl Cloud API key is paid; zero-cost path requires self-hosting AGPL-3.0 core.",
+        "latency_claim": "No latency benchmark in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/firecrawl/firecrawl-mcp-server"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/firecrawl/firecrawl-mcp-server"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md"
+          },
+          {
+            "label": "npm package `firecrawl-mcp`",
+            "url": "https://www.npmjs.com/package/firecrawl-mcp",
+            "version": "3.46.0",
+            "license": "MIT",
+            "modified": "2026-12-19T01:36:32.460Z"
+          }
+        ],
+        "gaps": [
+          "Cloud API key is paid; self-hosted feature parity unverified",
+          "Core Firecrawl is AGPL-3.0, not MIT",
+          "Generic scrape, no dedicated email/phone extractor",
+          "No numeric latency benchmark"
+        ],
+        "registries": {
+          "npm": {
+            "package": "firecrawl-mcp",
+            "version": "3.46.0",
+            "license": "MIT",
+            "modified": "2026-12-19T01:36:32.460Z"
+          }
+        }
+      },
+      "discovery": {
+        "lead_worker": "W03",
+        "workers": [
+          "W03",
+          "W04",
+          "W14"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Zero-Cost Lead, Maps & Talent Scrapers (MCP-Ready)",
+      "category_id": 2,
+      "repo_name": "spider-rs/spider",
+      "github_url": "https://github.com/spider-rs/spider",
+      "language": "Rust",
+      "license": "MIT",
+      "approx_stars": 2897,
+      "mcp_or_api_ready": "Yes — Rust/Node/Python library, CLI and `spider_mcp` MCP server per README install table; Spider Cloud is optional paid.",
+      "exact_role_in_anvil_os": "Replaces brittle in-house crawlers with a self-hosted Rust crawler for contractor directories, public permit pages and municipal registry portals.",
+      "larp_factor": 7,
+      "verification": {
+        "stars_verified": 2897,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "MIT",
+        "license_name": "MIT License",
+        "license_note": "GitHub API + crates.io: MIT.",
+        "last_push": "2026-12-13T12:04:18Z",
+        "days_since_last_push": 6,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README install table: cargo crate, CLI, Node package, Python package, MCP server `cargo install spider_mcp`",
+          "README evidence: README: cron schedules, sitemap discovery, WARC output, spider_worker decentralized crawling"
+        ],
+        "cost": "Free self-host (MIT; crates.io `spider`); Spider Cloud managed service from $40/mo optional (README).",
+        "latency_claim": "README benchmark: 100,000 pages over loopback in 3.9s on Apple M1 Max (loopback-only, not real-web latency).",
+        "latency_status": "benchmark_cited",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/spider-rs/spider"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/spider-rs/spider"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/spider-rs/spider/blob/main/README.md"
+          },
+          {
+            "label": "crates.io package `spider`",
+            "url": "https://crates.io/crates/spider",
+            "version": "2.54.10",
+            "downloads": 2150849,
+            "updated_at": "2026-12-13T11:52:17.509127Z"
+          }
+        ],
+        "gaps": [
+          "Benchmark is loopback-only, not municipal-portal latency",
+          "No contact/email extraction built in",
+          "Spider Cloud paid upsell; real-world rate limits/anti-bot unverified",
+          "No municipal permit schema"
+        ],
+        "registries": {
+          "crates_io": {
+            "name": "spider",
+            "version": "2.54.10",
+            "downloads": 2150849,
+            "updated_at": "2026-12-13T11:52:17.509127Z",
+            "license": "MIT"
+          }
+        }
+      },
+      "discovery": {
+        "lead_worker": "W03",
+        "workers": [
+          "W04"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Zero-Cost Lead, Maps & Talent Scrapers (MCP-Ready)",
+      "category_id": 2,
+      "repo_name": "speedyapply/JobSpy",
+      "github_url": "https://github.com/speedyapply/JobSpy",
+      "language": "Python",
+      "license": "MIT",
+      "approx_stars": 5099,
+      "mcp_or_api_ready": "Yes — Python library/CLI plus documented `mcp-jobspy` MCP server wrapper (README); optional proxies.",
+      "exact_role_in_anvil_os": "Replaces GoHighLevel/ServiceTitan manual talent-board searches with a Python scraper aggregating LinkedIn, Indeed, ZipRecruiter and other public job postings.",
+      "larp_factor": 5,
+      "verification": {
+        "stars_verified": 5099,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "MIT",
+        "license_name": "MIT License",
+        "license_note": "GitHub API: MIT.",
+        "last_push": "2026-11-20T18:30:36Z",
+        "days_since_last_push": 29,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: `scrape_jobs()` Python API, CLI usage, `mcp-jobspy` MCP server section with uvx config",
+          "README evidence: Scrapes LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Naukri, HelloWork, Bayt, BDJobs"
+        ],
+        "cost": "Free self-host (MIT); proxies/paid scraping APIs optional.",
+        "latency_claim": "No latency benchmark in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/speedyapply/JobSpy"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/speedyapply/JobSpy"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/speedyapply/JobSpy/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "Python not Rust/Go/TS",
+          "README says proxy support to bypass blocking; job-board ToS compliance unverified",
+          "MCP server is a separate companion package (mcp-jobspy), not in-repo",
+          "No latency benchmark"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W03",
+        "workers": [
+          "W04"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Zero-Cost Lead, Maps & Talent Scrapers (MCP-Ready)",
+      "category_id": 2,
+      "repo_name": "gocolly/colly",
+      "github_url": "https://github.com/gocolly/colly",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "approx_stars": 25618,
+      "mcp_or_api_ready": "No — Go library API only; no MCP server or REST/CLI service.",
+      "exact_role_in_anvil_os": "Replaces brittle custom lead-site scrapers with a lightweight Go crawler framework for contractor directories and local business pages.",
+      "larp_factor": 4,
+      "verification": {
+        "stars_verified": 25618,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "Apache-2.0",
+        "license_name": "Apache License 2.0",
+        "license_note": "GitHub API: Apache-2.0.",
+        "last_push": "2026-12-01T14:36:39Z",
+        "days_since_last_push": 18,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: clean Go interface to write crawlers/scrapers/spiders",
+          "README evidence: No MCP/API server; HTTP only through Go code"
+        ],
+        "cost": "Free self-host (Apache-2.0); README lists sponsors/backers, no paid tier required.",
+        "latency_claim": "README tagline 'Lightning Fast'; no numeric benchmark (vendor claim unverified).",
+        "latency_status": "unverified_vendor_claim",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/gocolly/colly"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/gocolly/colly"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/gocolly/colly/blob/master/README.md"
+          }
+        ],
+        "gaps": [
+          "No MCP/API service; Go integration required",
+          "No built-in email/phone parsing or dedupe",
+          "JS-rendered pages need an extra browser driver",
+          "ToS/robots compliance left to implementer; no numeric latency benchmark"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W03",
+        "workers": [
+          "W03",
+          "W04",
+          "W14"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Pure-Rust Embedded Graph + Vector Databases",
+      "category_id": 3,
+      "repo_name": "GrafeoDB/grafeo",
+      "github_url": "https://github.com/GrafeoDB/grafeo",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "approx_stars": 896,
+      "mcp_or_api_ready": "Yes — in-process pure-Rust graph+vector engine with Rust/Python/Node bindings and CLI; companion `grafeo-server` (HTTP) and `grafeo-mcp` (MCP) repos listed in README.",
+      "exact_role_in_anvil_os": "Replaces siloed job/asset lookups with an embeddable pure-Rust graph+vector engine for contractor, equipment and work-order relationships.",
+      "larp_factor": 7,
+      "verification": {
+        "stars_verified": 896,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "Apache-2.0",
+        "license_name": "Apache License 2.0",
+        "license_note": "GitHub API + crates.io: Apache-2.0.",
+        "last_push": "2026-12-19T23:09:52Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README table: grafeo-mcp (Model Context Protocol server), grafeo-server (HTTP server), gwp (gRPC wire protocol), LlamaIndex integration, Python/Node bindings, CLI",
+          "README evidence: Supports GQL, Cypher, Gremlin, GraphQL, SPARQL, SQL/PGQ; HNSW vector index"
+        ],
+        "cost": "Free self-host (Apache-2.0); no hosting fees; support/cloud terms not documented.",
+        "latency_claim": "No numeric latency figure in README despite benchmark link.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/GrafeoDB/grafeo"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/GrafeoDB/grafeo"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/GrafeoDB/grafeo/blob/main/README.md"
+          },
+          {
+            "label": "crates.io package `grafeo`",
+            "url": "https://crates.io/crates/grafeo",
+            "version": "0.6.3",
+            "downloads": 47960,
+            "updated_at": "2026-11-15T19:58:48.144282Z"
+          }
+        ],
+        "gaps": [
+          "MCP/HTTP server are separate companion repos; maturity not verified here",
+          "No numeric latency/benchmark extracted from README",
+          "Hosted/cloud pricing unverified",
+          "896 stars; production scale unverified"
+        ],
+        "registries": {
+          "crates_io": {
+            "name": "grafeo",
+            "version": "0.6.3",
+            "downloads": 47960,
+            "updated_at": "2026-11-15T19:58:48.144282Z",
+            "license": "Apache-2.0"
+          }
+        }
+      },
+      "discovery": {
+        "lead_worker": "W05",
+        "workers": [
+          "W05"
+        ],
+        "named_seed": true
+      }
+    },
+    {
+      "category": "Pure-Rust Embedded Graph + Vector Databases",
+      "category_id": 3,
+      "repo_name": "bhensley5/overgraph",
+      "github_url": "https://github.com/bhensley5/overgraph",
+      "language": "Rust",
+      "license": "Apache-2.0 (crates.io: MIT OR Apache-2.0)",
+      "approx_stars": 67,
+      "mcp_or_api_ready": "Yes — in-process Rust core with native Node.js/Python connectors and GQL; no server, REST or MCP.",
+      "exact_role_in_anvil_os": "Replaces fragmented CRM relationship and semantic-search stores with an in-process Rust graph+vector engine for agent memory and RAG.",
+      "larp_factor": 7,
+      "verification": {
+        "stars_verified": 67,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "Apache-2.0",
+        "license_name": "Apache License 2.0",
+        "license_note": "GitHub API: Apache-2.0; crates.io: MIT OR Apache-2.0.",
+        "last_push": "2026-12-03T03:31:46Z",
+        "days_since_last_push": 16,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: Rust core with napi-rs Node bindings and PyO3 Python bindings; function-call API and GQL; explicit 'no server, no network calls, no Docker'",
+          "README evidence: crates.io `overgraph` v0.18.2 verified"
+        ],
+        "cost": "Free self-host (Apache-2.0 / crates dual); overgraph.io commercial terms unverified.",
+        "latency_claim": "README claims sub-microsecond reads; no cited benchmark (vendor claim unverified).",
+        "latency_status": "unverified_vendor_claim",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/bhensley5/overgraph"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/bhensley5/overgraph"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/bhensley5/overgraph/blob/main/README.md"
+          },
+          {
+            "label": "crates.io package `overgraph`",
+            "url": "https://crates.io/crates/overgraph",
+            "version": "0.18.2",
+            "downloads": 1862,
+            "updated_at": "2026-11-27T17:43:56.444133Z"
+          }
+        ],
+        "gaps": [
+          "Only 67 stars; production maturity unproven",
+          "Sub-microsecond read claim not benchmarked/hardware-specified",
+          "No server/REST/MCP by design",
+          "Vector recall/index tuning details unverified; overgraph.io commercial terms unverified"
+        ],
+        "registries": {
+          "crates_io": {
+            "name": "overgraph",
+            "version": "0.18.2",
+            "downloads": 1862,
+            "updated_at": "2026-11-27T17:43:56.444133Z",
+            "license": "MIT OR Apache-2.0"
+          }
+        }
+      },
+      "discovery": {
+        "lead_worker": "W05",
+        "workers": [
+          "W05"
+        ],
+        "named_seed": true
+      }
+    },
+    {
+      "category": "Pure-Rust Embedded Graph + Vector Databases",
+      "category_id": 3,
+      "repo_name": "petgraph/petgraph",
+      "github_url": "https://github.com/petgraph/petgraph",
+      "language": "Rust",
+      "license": "Apache-2.0 (crates.io: MIT OR Apache-2.0)",
+      "approx_stars": 4090,
+      "mcp_or_api_ready": "Yes — Rust library API only (crates.io); no MCP, REST or CLI service.",
+      "exact_role_in_anvil_os": "Replaces ad-hoc in-memory maps for dispatch, dependency and routing logic with a proven Rust graph library.",
+      "larp_factor": 4,
+      "verification": {
+        "stars_verified": 4090,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "Apache-2.0",
+        "license_name": "Apache License 2.0",
+        "license_note": "GitHub API: Apache-2.0; crates.io: MIT OR Apache-2.0.",
+        "last_push": "2026-12-12T21:19:12Z",
+        "days_since_last_push": 7,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README/docs.rs Rust library API, crates.io `petgraph` v0.8.3 (697M downloads)",
+          "README evidence: No persistence, vector search or service layer"
+        ],
+        "cost": "Free (Apache-2.0; crates.io MIT OR Apache-2.0); no hosted tier.",
+        "latency_claim": "No latency/benchmark claim in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/petgraph/petgraph"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/petgraph/petgraph"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/petgraph/petgraph/blob/master/README.md"
+          },
+          {
+            "label": "crates.io package `petgraph`",
+            "url": "https://crates.io/crates/petgraph",
+            "version": "0.8.3",
+            "downloads": 697750403,
+            "updated_at": "2025-09-30T13:16:04.011947Z"
+          }
+        ],
+        "gaps": [
+          "Library only, no database/query layer",
+          "No vector search",
+          "README notes trunk branch mid-refactor to multi-crate layout",
+          "No benchmark in README"
+        ],
+        "registries": {
+          "crates_io": {
+            "name": "petgraph",
+            "version": "0.8.3",
+            "downloads": 697750403,
+            "updated_at": "2025-09-30T13:16:04.011947Z",
+            "license": "MIT OR Apache-2.0"
+          }
+        }
+      },
+      "discovery": {
+        "lead_worker": "W05",
+        "workers": [
+          "W05"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Pure-Rust Embedded Graph + Vector Databases",
+      "category_id": 3,
+      "repo_name": "lancedb/lancedb",
+      "github_url": "https://github.com/lancedb/lancedb",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "approx_stars": 12109,
+      "mcp_or_api_ready": "Yes — embedded SDKs for Rust/Python/TypeScript plus REST API; no MCP documented.",
+      "exact_role_in_anvil_os": "Replaces external vector-search SaaS with an embedded multimodal vector retrieval layer for manuals, permits and job-history embeddings.",
+      "larp_factor": 7,
+      "verification": {
+        "stars_verified": 12109,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "Apache-2.0",
+        "license_name": "Apache License 2.0",
+        "license_note": "GitHub API: Apache-2.0.",
+        "last_push": "2026-12-20T00:46:38Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: LanceDB Embedded runs in-application like SQLite; SDKs Python/TS/Rust; REST API reference; crates.io + npm packages verified"
+        ],
+        "cost": "Free self-host (Apache-2.0); LanceDB Cloud/Enterprise paid optional (pricing unverified).",
+        "latency_claim": "No latency benchmark in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/lancedb/lancedb"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/lancedb/lancedb"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/lancedb/lancedb/blob/main/README.md"
+          },
+          {
+            "label": "crates.io package `lancedb`",
+            "url": "https://crates.io/crates/lancedb",
+            "version": "0.42.1",
+            "downloads": 3169351,
+            "updated_at": "2026-11-30T21:24:55.51534Z"
+          },
+          {
+            "label": "npm package `@lancedb/lancedb`",
+            "url": "https://www.npmjs.com/package/@lancedb/lancedb",
+            "version": "0.42.1",
+            "license": "Apache-2.0",
+            "modified": "2026-12-17T07:20:42.427Z"
+          }
+        ],
+        "gaps": [
+          "No MCP",
+          "Vector-only, no graph traversal",
+          "Cloud/Enterprise pricing unverified",
+          "Embedded footprint and latency not benchmarked"
+        ],
+        "registries": {
+          "crates_io": {
+            "name": "lancedb",
+            "version": "0.42.1",
+            "downloads": 3169351,
+            "updated_at": "2026-11-30T21:24:55.51534Z",
+            "license": "Apache-2.0"
+          },
+          "npm": {
+            "package": "@lancedb/lancedb",
+            "version": "0.42.1",
+            "license": "Apache-2.0",
+            "modified": "2026-12-17T07:20:42.427Z"
+          }
+        }
+      },
+      "discovery": {
+        "lead_worker": "W05",
+        "workers": [
+          "W05",
+          "W06"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Pure-Rust Embedded Graph + Vector Databases",
+      "category_id": 3,
+      "repo_name": "duckdb/duckdb-spatial",
+      "github_url": "https://github.com/duckdb/duckdb-spatial",
+      "language": "C",
+      "license": "MIT",
+      "approx_stars": 729,
+      "mcp_or_api_ready": "Yes — DuckDB SQL extension/CLI; no MCP or REST server.",
+      "exact_role_in_anvil_os": "Replaces desktop GIS joins with an in-process DuckDB spatial extension for territory, route and asset-location analytics.",
+      "larp_factor": 5,
+      "verification": {
+        "stars_verified": 729,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "MIT",
+        "license_name": "MIT License",
+        "license_note": "GitHub API: MIT.",
+        "last_push": "2026-11-25T09:59:44Z",
+        "days_since_last_push": 24,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: DuckDB spatial extension installed through DuckDB extension mechanism; SQL interface",
+          "README evidence: README banner: WORK IN PROGRESS"
+        ],
+        "cost": "Free (MIT); compute cost borne by operator.",
+        "latency_claim": "No latency benchmark in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/duckdb/duckdb-spatial"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/duckdb/duckdb-spatial"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/duckdb/duckdb-spatial/blob/v2.0-cyanoptera/README.md"
+          }
+        ],
+        "gaps": [
+          "README explicitly marked WORK IN PROGRESS",
+          "Language is C, not Rust; geospatial only, no graph/vector engine",
+          "No MCP/REST",
+          "Extension distribution/versioning for embedded builds unverified"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W05",
+        "workers": [
+          "W06"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Always-On Agent Swarm & Task Orchestration",
+      "category_id": 4,
+      "repo_name": "paperclipai/paperclip",
+      "github_url": "https://github.com/paperclipai/paperclip",
+      "language": "TypeScript",
+      "license": "MIT",
+      "approx_stars": 123134,
+      "mcp_or_api_ready": "Yes — self-hosted TypeScript control plane (Node/React) with npm CLI (`npx paperclipai`), Docker image, MCP-server integrations and agent runner; no public REST API verified in README.",
+      "exact_role_in_anvil_os": "Replaces GoHighLevel's automation builder and task dashboard with a self-hosted TypeScript control plane that assigns, tracks and audits always-on AI agent teams.",
+      "larp_factor": 9,
+      "verification": {
+        "stars_verified": 123134,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "MIT",
+        "license_name": "MIT License",
+        "license_note": "GitHub API: MIT.",
+        "last_push": "2026-12-20T02:32:27Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: `npx paperclipai@latest onboard --yes`, Docker image, cross-provider runtime, MCP server integrations, RBAC/cost controls",
+          "README evidence: No documented public REST API surface in README"
+        ],
+        "cost": "Free self-host (MIT); Paperclip Cloud/waitlist pricing not verified.",
+        "latency_claim": "No latency/benchmark data in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/paperclipai/paperclip"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/paperclipai/paperclip"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/paperclipai/paperclip/blob/master/README.md"
+          }
+        ],
+        "gaps": [
+          "MCP support is described as integrations/MCP servers, not a verified public API contract",
+          "Cloud pricing/waitlist unverified",
+          "Security model and production hardening not independently audited",
+          "No latency benchmark"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W07",
+        "workers": [
+          "W07"
+        ],
+        "named_seed": true
+      }
+    },
+    {
+      "category": "Always-On Agent Swarm & Task Orchestration",
+      "category_id": 4,
+      "repo_name": "NousResearch/hermes-agent",
+      "github_url": "https://github.com/NousResearch/hermes-agent",
+      "language": "Python",
+      "license": "MIT (LICENSE; API reports Other)",
+      "approx_stars": 274613,
+      "mcp_or_api_ready": "Yes — Python agent runtime with CLI, MCP integration docs, and Telegram/Discord/Slack/WhatsApp/Signal gateways.",
+      "exact_role_in_anvil_os": "Replaces GoHighLevel conversational assistant and contact memory with a self-improving agent runtime that persists skills, memory and MCP tool access across sessions.",
+      "larp_factor": 9,
+      "verification": {
+        "stars_verified": 274613,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "NOASSERTION",
+        "license_name": "Other",
+        "license_note": "LICENSE probe: MIT License (Copyright 2025 Nous Research). GitHub API: Other/NOASSERTION.",
+        "last_push": "2026-12-20T02:23:12Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README feature table: MCP Integration link, Telegram/Discord/Slack/WhatsApp/Signal/CLI gateway, persistent memory, cron scheduling, terminal backends (local/Docker/SSH/Modal/Daytona/Vercel)",
+          "README evidence: Quick Install curl script; Python"
+        ],
+        "cost": "Free self-host (MIT per LICENSE); user pays model/API or local inference; README's '$5 VPS' claim unverified.",
+        "latency_claim": "No latency benchmark in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/NousResearch/hermes-agent"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/NousResearch/hermes-agent"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/NousResearch/hermes-agent/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "GitHub API license is Other/NOASSERTION; LICENSE file confirms MIT",
+          "Self-improving/learning-loop claims unverified",
+          "Model/API costs depend on provider; '$5 VPS' claim unverified",
+          "No latency benchmark; no official ServiceTitan/GoHighLevel connector"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W07",
+        "workers": [
+          "W07"
+        ],
+        "named_seed": true
+      }
+    },
+    {
+      "category": "Always-On Agent Swarm & Task Orchestration",
+      "category_id": 4,
+      "repo_name": "agentgateway/agentgateway",
+      "github_url": "https://github.com/agentgateway/agentgateway",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "approx_stars": 6935,
+      "mcp_or_api_ready": "Yes — Rust proxy on MCP and A2A protocols with OpenAI-compatible API and REST/config surface.",
+      "exact_role_in_anvil_os": "Replaces ad-hoc integration middleware with a Rust MCP/A2A proxy governing agent-to-tool and agent-to-LLM traffic.",
+      "larp_factor": 7,
+      "verification": {
+        "stars_verified": 6935,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "Apache-2.0",
+        "license_name": "Apache License 2.0",
+        "license_note": "GitHub API: Apache-2.0.",
+        "last_push": "2026-12-19T08:21:47Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: open-source proxy on MCP and A2A protocols; tool federation; stdio/http/sse/streamable HTTP transports",
+          "README evidence: Rust"
+        ],
+        "cost": "Free self-host (Apache-2.0); no paid tier stated.",
+        "latency_claim": "No published latency/throughput benchmark in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/agentgateway/agentgateway"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/agentgateway/agentgateway"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/agentgateway/agentgateway/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "No published latency/throughput benchmarks",
+          "A2A production maturity unverified",
+          "Deployment/governance feature depth not audited",
+          "No ServiceTitan/GoHighLevel connector"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W07",
+        "workers": [
+          "W08"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Always-On Agent Swarm & Task Orchestration",
+      "category_id": 4,
+      "repo_name": "windmill-labs/windmill",
+      "github_url": "https://github.com/windmill-labs/windmill",
+      "language": "Rust",
+      "license": "Apache-2.0 / AGPL-3.0 + proprietary enterprise (API reports Other)",
+      "approx_stars": 19171,
+      "mcp_or_api_ready": "Yes — self-hostable Rust orchestrator exposing MCP servers, REST/GraphQL APIs, CLI, SDK and WebSocket.",
+      "exact_role_in_anvil_os": "Replaces GoHighLevel/n8n-style workflow builders and custom app hosting with self-hostable code-first orchestration for electrical ops.",
+      "larp_factor": 7,
+      "verification": {
+        "stars_verified": 19171,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "NOASSERTION",
+        "license_name": "Other",
+        "license_note": "LICENSE probe: variously Apache-2.0, AGPLv3, and proprietary for enterprise features. GitHub API: Other/NOASSERTION.",
+        "last_push": "2026-12-19T14:01:29Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: scripts become APIs and cron jobs; MCP servers, API client, GraphQL, CLI, SDK, WebSocket/Kafka triggers, Docker self-host",
+          "README evidence: License: Apache-2.0/AGPLv3 plus proprietary enterprise features"
+        ],
+        "cost": "Self-host free under mixed Apache-2.0/AGPL-3.0; proprietary enterprise features and cloud require commercial terms (pricing unverified).",
+        "latency_claim": "README claims fastest self-hostable orchestrator vs Airflow/Prefect/Temporal; no numeric benchmark in excerpt.",
+        "latency_status": "unverified_vendor_claim",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/windmill-labs/windmill"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/windmill-labs/windmill"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/windmill-labs/windmill/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "Mixed license stack (Apache-2.0/AGPL-3.0/proprietary enterprise; GitHub API Other)",
+          "'Fastest orchestrator' claim lacks numeric benchmark",
+          "Enterprise features commercial; pricing unverified",
+          "No ServiceTitan/GoHighLevel integration"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W07",
+        "workers": [
+          "W07"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Always-On Agent Swarm & Task Orchestration",
+      "category_id": 4,
+      "repo_name": "microsoft/playwright-mcp",
+      "github_url": "https://github.com/microsoft/playwright-mcp",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "approx_stars": 41242,
+      "mcp_or_api_ready": "Yes — MCP server (`@playwright/mcp` on npm), CLI and SDK for browser automation via accessibility snapshots.",
+      "exact_role_in_anvil_os": "Replaces brittle RPA scripts for vendor portals with an MCP browser runner that lets agents drive Playwright workflows.",
+      "larp_factor": 6,
+      "verification": {
+        "stars_verified": 41242,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "Apache-2.0",
+        "license_name": "Apache License 2.0",
+        "license_note": "GitHub API + npm: Apache-2.0.",
+        "last_push": "2026-12-17T23:28:40Z",
+        "days_since_last_push": 2,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: 'Model Context Protocol (MCP) server that provides browser automation capabilities using Playwright'",
+          "README evidence: npm `@playwright/mcp` v0.0.88 Apache-2.0 verified; Docker support; CLI flags"
+        ],
+        "cost": "Free self-host (Apache-2.0); browser compute on operator.",
+        "latency_claim": "No latency/benchmark numbers in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/microsoft/playwright-mcp"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/microsoft/playwright-mcp"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/microsoft/playwright-mcp/blob/main/README.md"
+          },
+          {
+            "label": "npm package `@playwright/mcp`",
+            "url": "https://www.npmjs.com/package/@playwright/mcp",
+            "version": "0.0.88",
+            "license": "Apache-2.0",
+            "modified": "2026-12-17T23:32:35.535Z"
+          }
+        ],
+        "gaps": [
+          "No latency, concurrency or token-cost numbers",
+          "Session sandboxing/security model not documented in README",
+          "README notes CLI+skills can be better suited for coding agents than MCP",
+          "No ServiceTitan integration"
+        ],
+        "registries": {
+          "npm": {
+            "package": "@playwright/mcp",
+            "version": "0.0.88",
+            "license": "Apache-2.0",
+            "modified": "2026-12-17T23:32:35.535Z"
+          }
+        }
+      },
+      "discovery": {
+        "lead_worker": "W07",
+        "workers": [
+          "W03",
+          "W08"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+      "category_id": 5,
+      "repo_name": "livekit/agents",
+      "github_url": "https://github.com/livekit/agents",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "approx_stars": 15816,
+      "mcp_or_api_ready": "Yes — Python SDK/CLI with native MCP tool support, WebRTC/WebSocket transports and LiveKit telephony integration; LiveKit server is separate.",
+      "exact_role_in_anvil_os": "Replaces ServiceTitan/GoHighLevel hosted voice-agent layers with self-hosted realtime STT-LLM-TTS agent pipelines over LiveKit WebRTC and SIP telephony.",
+      "larp_factor": 8,
+      "verification": {
+        "stars_verified": 15816,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "Apache-2.0",
+        "license_name": "Apache License 2.0",
+        "license_note": "GitHub API: Apache-2.0.",
+        "last_push": "2026-12-20T02:08:53Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: native MCP support, extensive WebRTC clients, telephony integration via LiveKit SIP stack (make/receive calls)",
+          "README evidence: Python SDK (`livekit-agents`), plugins for model providers, CLI, dispatch APIs"
+        ],
+        "cost": "Free self-host (Apache-2.0); LiveKit Cloud paid optional; STT/LLM/TTS provider usage and media-server compute extra (pricing unverified).",
+        "latency_claim": "No numeric latency benchmark; README calls some models 'low-latency'; sub-200ms telephony target unverified.",
+        "latency_status": "unverified_target",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/livekit/agents"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/livekit/agents"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/livekit/agents/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "Sub-200ms telephony is an unverified target; no numeric benchmark in README",
+          "Requires separate LiveKit server deployment",
+          "STT/LLM/TTS provider costs not quantified",
+          "MCP integration depth not benchmarked"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W09",
+        "workers": [
+          "W09",
+          "W10"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+      "category_id": 5,
+      "repo_name": "pipecat-ai/pipecat",
+      "github_url": "https://github.com/pipecat-ai/pipecat",
+      "language": "Python",
+      "license": "BSD-2-Clause",
+      "approx_stars": 17941,
+      "mcp_or_api_ready": "Yes — Python SDK/CLI and WebSocket/WebRTC transports; MCP not confirmed in README.",
+      "exact_role_in_anvil_os": "Replaces closed voice-bot pipelines with an open Python frame-based orchestration layer for streaming ASR, LLM, TTS and telephony transports.",
+      "larp_factor": 8,
+      "verification": {
+        "stars_verified": 17941,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "BSD-2-Clause",
+        "license_name": "BSD 2-Clause \"Simplified\" License",
+        "license_note": "GitHub API: BSD-2-Clause.",
+        "last_push": "2026-12-19T02:26:07Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: 'Real-Time: Ultra-low latency interaction with different transports (e.g. WebSockets or WebRTC)'; client SDKs; `pipecat init quickstart` CLI",
+          "README evidence: Python framework maintained by Daily and community"
+        ],
+        "cost": "Free self-host (BSD-2-Clause); Daily-hosted transport paid optional; STT/LLM/TTS providers extra (pricing unverified).",
+        "latency_claim": "README claims 'ultra-low latency' WebSocket/WebRTC transports; no numeric benchmark (vendor claim unverified); sub-200ms target unverified.",
+        "latency_status": "unverified_target",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/pipecat-ai/pipecat"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/pipecat-ai/pipecat/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "Ultra-low-latency claim unquantified; no sub-200ms benchmark",
+          "MCP support not evidenced in README",
+          "Telephony/SIP path depends on external transport providers",
+          "Vendor-maintained (Daily) governance dependency; provider costs unquantified"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W09",
+        "workers": [
+          "W09",
+          "W10"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+      "category_id": 5,
+      "repo_name": "livekit/livekit",
+      "github_url": "https://github.com/livekit/livekit",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "approx_stars": 22764,
+      "mcp_or_api_ready": "Yes — Go WebRTC SFU with REST/WebSocket APIs and multi-language SDKs; LiveKit docs MCP referenced; SIP telephony via LiveKit telephony stack.",
+      "exact_role_in_anvil_os": "Replaces third-party call-routing media backbones with a self-hosted Go WebRTC SFU carrying contractor-to-AI audio and data.",
+      "larp_factor": 8,
+      "verification": {
+        "stars_verified": 22764,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "Apache-2.0",
+        "license_name": "Apache License 2.0",
+        "license_note": "GitHub API: Apache-2.0.",
+        "last_push": "2026-12-19T00:57:54Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: self-hostable WebRTC SFU; SDKs/clients; docs MCP (`https://docs.livekit.io/mcp/`); agent skills",
+          "README evidence: Go server, REST/WebSocket APIs"
+        ],
+        "cost": "Free self-host (Apache-2.0); LiveKit Cloud paid optional; TURN/bandwidth/server operations are real cost (pricing unverified).",
+        "latency_claim": "No numeric latency benchmark in README; sub-200ms target unverified.",
+        "latency_status": "unverified_target",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/livekit/livekit"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/livekit/livekit"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/livekit/livekit/blob/master/README.md"
+          }
+        ],
+        "gaps": [
+          "No numeric latency benchmark; sub-200ms target unverified",
+          "PSTN/SIP gateway requires companion stack",
+          "Operational burden of distributed SFU",
+          "README MCP reference is a docs MCP, not an agent tool server"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W09",
+        "workers": [
+          "W09"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+      "category_id": 5,
+      "repo_name": "webrtc-rs/webrtc",
+      "github_url": "https://github.com/webrtc-rs/webrtc",
+      "language": "Rust",
+      "license": "Apache-2.0 (crates.io: MIT/Apache-2.0)",
+      "approx_stars": 5208,
+      "mcp_or_api_ready": "Yes — Rust library API (crates.io `webrtc`); no MCP, REST or SIP/PSTN bridge.",
+      "exact_role_in_anvil_os": "Replaces a vendor WebRTC SDK dependency with an embeddable Rust async WebRTC engine for ANVIL's own low-latency media endpoints.",
+      "larp_factor": 8,
+      "verification": {
+        "stars_verified": 5208,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "Apache-2.0",
+        "license_name": "Apache License 2.0",
+        "license_note": "GitHub API: Apache-2.0; crates.io: MIT/Apache-2.0.",
+        "last_push": "2026-12-20T00:45:55Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: async-friendly Rust WebRTC implementation; `rtc` sans-I/O protocol core with 95%+ W3C API compliance; crate `webrtc`",
+          "README evidence: No MCP or hosted API"
+        ],
+        "cost": "Free (Apache-2.0; crates.io MIT/Apache-2.0); engineering cost to integrate.",
+        "latency_claim": "README micro-benchmark cites DTLS record encryption 1.015 µs → 262 ns; no end-to-end voice/sub-200ms benchmark.",
+        "latency_status": "benchmark_cited",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/webrtc-rs/webrtc"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/webrtc-rs/webrtc"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/webrtc-rs/webrtc/blob/master/README.md"
+          },
+          {
+            "label": "crates.io package `webrtc`",
+            "url": "https://crates.io/crates/webrtc",
+            "version": "0.21.4",
+            "downloads": 11470212,
+            "updated_at": "2026-12-14T00:48:30.089463Z"
+          }
+        ],
+        "gaps": [
+          "No SIP/PSTN bridge",
+          "No MCP/REST",
+          "Requires Rust signaling/engineering",
+          "README benchmark is DTLS micro-optimization, not end-to-end voice latency"
+        ],
+        "registries": {
+          "crates_io": {
+            "name": "webrtc",
+            "version": "0.21.4",
+            "downloads": 11470212,
+            "updated_at": "2026-12-14T00:48:30.089463Z",
+            "license": "MIT/Apache-2.0"
+          }
+        }
+      },
+      "discovery": {
+        "lead_worker": "W09",
+        "workers": [
+          "W09"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+      "category_id": 5,
+      "repo_name": "elevenlabs/elevenlabs-python",
+      "github_url": "https://github.com/elevenlabs/elevenlabs-python",
+      "language": "Python",
+      "license": "MIT",
+      "approx_stars": 3223,
+      "mcp_or_api_ready": "Yes — official REST/WebSocket Python SDK for ElevenLabs API; no MCP in this repo (ElevenLabs hosted MCP exists separately; local elevenlabs-mcp repo is deprecated).",
+      "exact_role_in_anvil_os": "Replaces GoHighLevel's hosted voice add-on with the official ElevenLabs Python SDK for scriptable TTS, voice and agent audio.",
+      "larp_factor": 9,
+      "verification": {
+        "stars_verified": 3223,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "MIT",
+        "license_name": "MIT License",
+        "license_note": "GitHub API: MIT.",
+        "last_push": "2026-12-18T11:41:50Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: official Python SDK; HTTP API docs; WebSocket/real-time agent support; `pip install elevenlabs`",
+          "README evidence: No MCP instance in repo; elevenlabs/elevenlabs-mcp README marks local MCP deprecated in favor of hosted MCP"
+        ],
+        "cost": "SDK free (MIT); ElevenLabs cloud API is commercial/metered; pricing and rate limits not verified in README.",
+        "latency_claim": "README references a real-time model (eleven_v4_turbo) but gives no numeric latency; sub-200ms target unverified.",
+        "latency_status": "unverified_vendor_claim",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/elevenlabs/elevenlabs-python"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/elevenlabs/elevenlabs-python"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/elevenlabs/elevenlabs-python/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "Proprietary hosted service, not self-hostable; per-character billing risk",
+          "Pricing and rate limits unverified",
+          "No numeric latency benchmark; sub-200ms target unverified",
+          "Local MCP server repo deprecated in favor of hosted MCP"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W09",
+        "workers": [
+          "W10"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Outbound, Ads, Content & Review Loops",
+      "category_id": 6,
+      "repo_name": "gitroomhq/postiz-app",
+      "github_url": "https://github.com/gitroomhq/postiz-app",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "approx_stars": 44183,
+      "mcp_or_api_ready": "Yes — MCP server (postiz.com/mcp), public REST API, NodeJS SDK, N8N/Make integrations and CLI; self-host via Docker.",
+      "exact_role_in_anvil_os": "Replaces GoHighLevel social planner and post scheduler with self-hosted multi-channel scheduling, analytics and agent-driven content publishing.",
+      "larp_factor": 8,
+      "verification": {
+        "stars_verified": 44183,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "AGPL-3.0",
+        "license_name": "GNU Affero General Public License v3.0",
+        "license_note": "GitHub API: AGPL-3.0.",
+        "last_push": "2026-12-18T07:56:57Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README badges/links: MCP Server (postiz.com/mcp), Public API docs, NodeJS SDK `@postiz/node`, N8N custom node, Make.com integration, CLI",
+          "README evidence: npm `@postiz/node` v1.0.8 AGPL-3.0 verified"
+        ],
+        "cost": "Free self-host (AGPL-3.0); Postiz Cloud paid optional (pricing unverified).",
+        "latency_claim": "No latency claim in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/gitroomhq/postiz-app"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/gitroomhq/postiz-app"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/gitroomhq/postiz-app/blob/main/README.md"
+          },
+          {
+            "label": "npm package `@postiz/node`",
+            "url": "https://www.npmjs.com/package/@postiz/node",
+            "version": "1.0.8",
+            "license": "AGPL-3.0",
+            "modified": "2025-07-27T06:10:00.036Z"
+          }
+        ],
+        "gaps": [
+          "MCP server feature depth not verified from README",
+          "AGPL-3.0 network-copyleft obligations for hosted use",
+          "Per-channel API rate limits undocumented",
+          "No latency/benchmark data"
+        ],
+        "registries": {
+          "npm": {
+            "package": "@postiz/node",
+            "version": "1.0.8",
+            "license": "AGPL-3.0",
+            "modified": "2025-07-27T06:10:00.036Z"
+          }
+        }
+      },
+      "discovery": {
+        "lead_worker": "W11",
+        "workers": [
+          "W11"
+        ],
+        "named_seed": true
+      }
+    },
+    {
+      "category": "Outbound, Ads, Content & Review Loops",
+      "category_id": 6,
+      "repo_name": "ethanplusai/sellbird",
+      "github_url": "https://github.com/ethanplusai/sellbird",
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "approx_stars": 11935,
+      "mcp_or_api_ready": "Yes — CLI + localhost dashboard + Claude/Codex agent integration; no public REST or MCP server documented.",
+      "exact_role_in_anvil_os": "Replaces GoHighLevel outreach sequences by finding prospects, verifying emails, drafting and sending cold email with human approval via local CLI/dashboard.",
+      "larp_factor": 7,
+      "verification": {
+        "stars_verified": 11935,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "AGPL-3.0",
+        "license_name": "GNU Affero General Public License v3.0",
+        "license_note": "GitHub API: AGPL-3.0.",
+        "last_push": "2026-12-19T08:29:35Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: finds companies/decision-makers, verifies emails (verified/risky/guess/invalid), writes short sequences, sends via Gmail/Microsoft 365/SMTP inside daily limits/office hours, handles replies",
+          "README evidence: CLI (`sellbird run`, `sellbird connect`), localhost dashboard, Docker option; no MCP topic"
+        ],
+        "cost": "Free self-host (AGPL-3.0); runs on user's Claude/ChatGPT plan; recommended mailbox warmup (TrulyInbox) is third-party paid; pricing unverified.",
+        "latency_claim": "No latency claim in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/ethanplusai/sellbird"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/ethanplusai/sellbird"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/ethanplusai/sellbird/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "No built-in SMTP rotation; mailbox warmup depends on third-party TrulyInbox",
+          "No public REST/MCP server documented",
+          "Cold-email compliance and deliverability not addressed in README",
+          "Depends on user's Claude/ChatGPT plan; no benchmark/latency data"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W11",
+        "workers": [],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Outbound, Ads, Content & Review Loops",
+      "category_id": 6,
+      "repo_name": "twentyhq/twenty",
+      "github_url": "https://github.com/twentyhq/twenty",
+      "language": "TypeScript",
+      "license": "AGPL-3.0 with commercial-license files (API reports Other)",
+      "approx_stars": 62454,
+      "mcp_or_api_ready": "Yes — self-hosted CRM with Twenty CLI and SDK; REST/GraphQL API not explicitly verified from README excerpt.",
+      "exact_role_in_anvil_os": "Replaces ServiceTitan/GoHighLevel CRM core with a versionable TypeScript CRM (CLI, SDK, Docker self-host) for contractor pipelines.",
+      "larp_factor": 7,
+      "verification": {
+        "stars_verified": 62454,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "NOASSERTION",
+        "license_name": "Other",
+        "license_note": "LICENSE probe: 'mostly licensed under AGPLv3' with certain enterprise files under commercial license, marked @license Enterprise. GitHub API: Other/NOASSERTION.",
+        "last_push": "2026-12-20T02:20:19Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: Twenty CLI (`twenty app init my-app`), `twenty-sdk/define` objects/fields/views as code, Docker self-hosting",
+          "README evidence: No MCP server evidenced; API docs not in README snippet"
+        ],
+        "cost": "Free self-host under AGPL-3.0 plus commercial-license files; Twenty Cloud paid optional (pricing unverified).",
+        "latency_claim": "No latency claim in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/twentyhq/twenty"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/twentyhq/twenty"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/twentyhq/twenty/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "License mix: AGPL-3.0 with commercial-licensed files (GitHub API Other) — legal review needed",
+          "No MCP evidenced",
+          "REST/GraphQL API endpoints not verified from README",
+          "No benchmark/latency data"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W11",
+        "workers": [
+          "W12"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Outbound, Ads, Content & Review Loops",
+      "category_id": 6,
+      "repo_name": "mautic/mautic",
+      "github_url": "https://github.com/mautic/mautic",
+      "language": "PHP",
+      "license": "GPL-3.0 (LICENSE; API reports Other)",
+      "approx_stars": 11258,
+      "mcp_or_api_ready": "Yes — REST API (developer API reference docs) + self-hosted web app/CLI; no MCP.",
+      "exact_role_in_anvil_os": "Replaces GoHighLevel marketing automation with a self-hosted PHP campaign, segmentation and email workflow engine with REST API.",
+      "larp_factor": 5,
+      "verification": {
+        "stars_verified": 11258,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "NOASSERTION",
+        "license_name": "Other",
+        "license_note": "LICENSE probe: GNU General Public License v3.0 or later. GitHub API: Other/NOASSERTION.",
+        "last_push": "2026-12-20T00:59:13Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: developer documentation including API reference docs; Mautic marketplace; self-host install and CLI commands",
+          "README evidence: No MCP"
+        ],
+        "cost": "Free self-host (GPL-3.0); paid trial/cloud optional (pricing unverified).",
+        "latency_claim": "No latency claim in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/mautic/mautic"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/mautic/mautic"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/mautic/mautic/blob/8.x/README.md"
+          }
+        ],
+        "gaps": [
+          "No MCP",
+          "GPL-3.0 copyleft; PHP/MySQL operational overhead",
+          "No SMTP rotation/mailbox warmup evidenced",
+          "Cold-email compliance and deliverability unverified; no benchmark"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W11",
+        "workers": [
+          "W12"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Outbound, Ads, Content & Review Loops",
+      "category_id": 6,
+      "repo_name": "reacherhq/check-if-email-exists",
+      "github_url": "https://github.com/reacherhq/check-if-email-exists",
+      "language": "Rust",
+      "license": "MIT",
+      "approx_stars": 10642,
+      "mcp_or_api_ready": "Yes — Rust crate, CLI and HTTP backend (Docker); no MCP.",
+      "exact_role_in_anvil_os": "Replaces GoHighLevel lead-email verification with a self-hosted Rust HTTP backend and CLI that checks address existence without sending mail.",
+      "larp_factor": 3,
+      "verification": {
+        "stars_verified": 10642,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "MIT",
+        "license_name": "MIT License",
+        "license_note": "GitHub API + crates.io: MIT.",
+        "last_push": "2026-12-16T15:37:23Z",
+        "days_since_last_push": 3,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: HTTP backend (Docker image `reacherhq/backend`), Rust crate, CLI binary",
+          "README evidence: README: CLI checks directly from computer; outbound port 25 required; SMTP proxy for volume"
+        ],
+        "cost": "Free self-host (MIT); final SaaS (No2Bounce) and SMTP proxy services optional/paid (pricing unverified).",
+        "latency_claim": "No latency benchmark in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/reacherhq/check-if-email-exists"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/reacherhq/check-if-email-exists"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/reacherhq/check-if-email-exists/blob/master/README.md"
+          },
+          {
+            "label": "crates.io package `check-if-email-exists`",
+            "url": "https://crates.io/crates/check-if-email-exists",
+            "version": "0.11.11",
+            "downloads": 268562,
+            "updated_at": "2026-10-30T21:08:25.819349Z"
+          }
+        ],
+        "gaps": [
+          "No MCP",
+          "SMTP probing requires outbound port 25 and proxies at volume; providers may block",
+          "SaaS/proxy pricing unverified",
+          "No benchmark/latency data"
+        ],
+        "registries": {
+          "crates_io": {
+            "name": "check-if-email-exists",
+            "version": "0.11.11",
+            "downloads": 268562,
+            "updated_at": "2026-10-30T21:08:25.819349Z",
+            "license": "MIT"
+          }
+        }
+      },
+      "discovery": {
+        "lead_worker": "W11",
+        "workers": [
+          "W12"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+      "category_id": 7,
+      "repo_name": "reinterpretcat/vrp",
+      "github_url": "https://github.com/reinterpretcat/vrp",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "approx_stars": 516,
+      "mcp_or_api_ready": "Yes — Rust crate (`vrp-core`), `vrp-cli` binary, Python interop, Docker image and WASM; no MCP or REST server.",
+      "exact_role_in_anvil_os": "Replaces ServiceTitan route sequencing with a self-hosted Rust rich-VRP solver for technician routing, time windows, capacities and skills.",
+      "larp_factor": 6,
+      "verification": {
+        "stars_verified": 516,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "Apache-2.0",
+        "license_name": "Apache License 2.0",
+        "license_note": "GitHub API + crates.io: Apache-2.0. Note crates.io last version update 2024-11-10 while repo pushed 2026-12-16.",
+        "last_push": "2026-12-16T10:24:02Z",
+        "days_since_last_push": 3,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: vrp-core crate, vrp-cli (pip/Docker/WASM), examples for Rust/Python/JS",
+          "README evidence: No MCP/REST server"
+        ],
+        "cost": "Free self-host (Apache-2.0); solver compute and modeling engineering cost.",
+        "latency_claim": "No latency/benchmark figure in README; solve time depends on instance size/heuristic.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/reinterpretcat/vrp"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/reinterpretcat/vrp"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/reinterpretcat/vrp/blob/master/README.md"
+          },
+          {
+            "label": "crates.io package `vrp-core`",
+            "url": "https://crates.io/crates/vrp-core",
+            "version": "1.25.0",
+            "downloads": 134450,
+            "updated_at": "2024-11-10T19:32:10.932662Z"
+          }
+        ],
+        "gaps": [
+          "No MCP/REST server; needs wrapper service",
+          "Requires custom VRP model authoring for electrical constraints",
+          "README truncated in collection; skills/breaks/multi-depot coverage not fully verified",
+          "No published benchmark/latency"
+        ],
+        "registries": {
+          "crates_io": {
+            "name": "vrp-core",
+            "version": "1.25.0",
+            "downloads": 134450,
+            "updated_at": "2024-11-10T19:32:10.932662Z",
+            "license": "Apache-2.0"
+          }
+        }
+      },
+      "discovery": {
+        "lead_worker": "W13",
+        "workers": [
+          "W13"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+      "category_id": 7,
+      "repo_name": "Project-OSRM/osrm-backend",
+      "github_url": "https://github.com/Project-OSRM/osrm-backend",
+      "language": "C++",
+      "license": "BSD-2-Clause",
+      "approx_stars": 8310,
+      "mcp_or_api_ready": "Yes — HTTP REST API (Nearest, Route, Table, Match, Trip) plus C++ library, Node and Python bindings; no MCP.",
+      "exact_role_in_anvil_os": "Replaces commercial ETA/travel-time APIs with a self-hosted OSM routing engine exposing Route, Table and Match HTTP services.",
+      "larp_factor": 5,
+      "verification": {
+        "stars_verified": 8310,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "BSD-2-Clause",
+        "license_name": "BSD 2-Clause \"Simplified\" License",
+        "license_note": "GitHub API: BSD-2-Clause.",
+        "last_push": "2026-12-19T18:31:51Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: services available via HTTP API, C++ library and NodeJs wrapper — Nearest, Route, Table, Match, Trip, Tile",
+          "README evidence: Docker quickstart"
+        ],
+        "cost": "Free self-host (BSD-2-Clause); OSM data free; server and preprocessing costs borne by operator.",
+        "latency_claim": "README calls it a 'high performance routing engine' without a numeric benchmark (vendor claim unverified).",
+        "latency_status": "unverified_vendor_claim",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/Project-OSRM/osrm-backend"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/Project-OSRM/osrm-backend"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/Project-OSRM/osrm-backend/blob/master/README.md"
+          }
+        ],
+        "gaps": [
+          "No MCP; route optimization/dispatch not included (pair with VRP solver)",
+          "Requires OSM extract preprocessing (osrm-extract/partition/customize)",
+          "No numeric latency/throughput benchmark",
+          "Map data freshness is operator responsibility"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W13",
+        "workers": [
+          "W13"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+      "category_id": 7,
+      "repo_name": "chromedp/chromedp",
+      "github_url": "https://github.com/chromedp/chromedp",
+      "language": "Go",
+      "license": "MIT",
+      "approx_stars": 13419,
+      "mcp_or_api_ready": "Yes — Go library API driving Chrome over Chrome DevTools Protocol (WebSocket); no MCP server.",
+      "exact_role_in_anvil_os": "Replaces manual supplier-portal price checks and form work with a Go CDP driver for JS-heavy copper, wire and switchgear distributor catalogs.",
+      "larp_factor": 4,
+      "verification": {
+        "stars_verified": 13419,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "MIT",
+        "license_name": "MIT License",
+        "license_note": "GitHub API: MIT.",
+        "last_push": "2026-12-08T23:49:17Z",
+        "days_since_last_push": 11,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: Go package driving Chrome via CDP; typed `cdproto` API; requires local Chrome/Chromium",
+          "README evidence: No MCP; automation layer only"
+        ],
+        "cost": "Free (MIT); headless Chrome compute and maintenance cost.",
+        "latency_claim": "No latency claim in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/chromedp/chromedp"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/chromedp/chromedp"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/chromedp/chromedp/blob/main/README.md"
+          }
+        ],
+        "gaps": [
+          "No copper/switchgear-specific scraper; generic automation only",
+          "No MCP; requires Go integration",
+          "No scheduling/price-diff storage; brittle to portal UI/auth changes",
+          "Anti-bot/ToS compliance and resource footprint unverified"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W13",
+        "workers": [
+          "W03",
+          "W14"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+      "category_id": 7,
+      "repo_name": "iamvishnusankar/next-sitemap",
+      "github_url": "https://github.com/iamvishnusankar/next-sitemap",
+      "language": "TypeScript",
+      "license": "MIT",
+      "approx_stars": 3751,
+      "mcp_or_api_ready": "Yes — Node/TypeScript config API and CLI; no MCP or runtime REST API.",
+      "exact_role_in_anvil_os": "Replaces hand-maintained sitemap/robots plumbing with a build-time generator for programmatic service-area and /jobs pages on Next.js sites.",
+      "larp_factor": 2,
+      "verification": {
+        "stars_verified": 3751,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "MIT",
+        "license_name": "MIT License",
+        "license_note": "GitHub API + npm: MIT.",
+        "last_push": "2026-05-13T14:13:39Z",
+        "days_since_last_push": 220,
+        "activity_status": "slow/stale (>180d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: postbuild CLI/config for sitemaps and robots.txt; index sitemaps; `next-sitemap.config.js`",
+          "README evidence: npm `next-sitemap` v4.2.3 MIT verified"
+        ],
+        "cost": "Free (MIT); negligible build-time compute.",
+        "latency_claim": "No latency claim in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/iamvishnusankar/next-sitemap"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/iamvishnusankar/next-sitemap"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/iamvishnusankar/next-sitemap/blob/master/README.md"
+          },
+          {
+            "label": "npm package `next-sitemap`",
+            "url": "https://www.npmjs.com/package/next-sitemap",
+            "version": "4.2.3",
+            "license": "MIT",
+            "modified": "2023-09-06T07:11:27.385Z"
+          }
+        ],
+        "gaps": [
+          "Sitemap.xml/robots.txt only; no /jobs XML feed generation",
+          "Next.js-specific",
+          "No MCP/REST runtime",
+          "Last push 2026-05-13 (slower cadence than peers); no benchmark"
+        ],
+        "registries": {
+          "npm": {
+            "package": "next-sitemap",
+            "version": "4.2.3",
+            "license": "MIT",
+            "modified": "2023-09-06T07:11:27.385Z"
+          }
+        }
+      },
+      "discovery": {
+        "lead_worker": "W13",
+        "workers": [
+          "W14"
+        ],
+        "named_seed": false
+      }
+    },
+    {
+      "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+      "category_id": 7,
+      "repo_name": "bigcapitalhq/bigcapital",
+      "github_url": "https://github.com/bigcapitalhq/bigcapital",
+      "language": "TypeScript",
+      "license": "AGPL-3.0 (open-source edition)",
+      "approx_stars": 4344,
+      "mcp_or_api_ready": "No — Docker/self-hosted accounting web app; no public REST or MCP API documented in README (API existence unverified).",
+      "exact_role_in_anvil_os": "Replaces ServiceTitan/GoHighLevel invoicing, double-entry ledger and financial reporting with a self-hosted accounting and inventory app.",
+      "larp_factor": 6,
+      "verification": {
+        "stars_verified": 4344,
+        "stars_checked_at": "2026-12-20T02:43:20.841833+00:00",
+        "license_github_api": "AGPL-3.0",
+        "license_name": "GNU Affero General Public License v3.0",
+        "license_note": "GitHub API + README: AGPL-3.0 open-source edition; enterprise license separate.",
+        "last_push": "2026-12-19T09:48:02Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "archived": false,
+        "interface_evidence": [
+          "README evidence: README: self-host with Docker; open-source edition GNU AGPL v3; enterprise features separate license",
+          "README evidence: No API/MCP docs in README"
+        ],
+        "cost": "Open-source edition free self-host (AGPL-3.0); Enterprise Edition features require separate commercial license (pricing unverified).",
+        "latency_claim": "No latency claim in README.",
+        "latency_status": "none",
+        "evidence": [
+          {
+            "label": "GitHub repository API verification",
+            "url": "https://api.github.com/repos/bigcapitalhq/bigcapital"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/bigcapitalhq/bigcapital"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/bigcapitalhq/bigcapital/blob/develop/README.md"
+          }
+        ],
+        "gaps": [
+          "No MCP or documented API in README; API existence unverified",
+          "AGPL-3.0 copyleft for modified network use",
+          "Enterprise features separately licensed",
+          "Contractor job costing/payroll/tax compliance not verified; no benchmark"
+        ]
+      },
+      "discovery": {
+        "lead_worker": "W13",
+        "workers": [
+          "W15"
+        ],
+        "named_seed": false
+      }
+    }
+  ],
+  "expanded_discovery": {
+    "note": "Verified candidates discovered during the same swarm that were not selected into the 5-per-category core table; includes expanded topics (HF models, npm/crates packages, robotics, mathematics/optimization, finance/Excel/Google integrators, defensive security). All GitHub metadata is API-verified; all HF/npm/crates metadata is public-API verified at run time.",
+    "additional_verified_repos": [
+      {
+        "category": "Geospatial Power Grid & City Infrastructure",
+        "category_id": 1,
+        "repo_name": "drolbr/Overpass-API",
+        "github_url": "https://github.com/drolbr/Overpass-API",
+        "language": "C++",
+        "license": "AGPL-3.0",
+        "approx_stars": 950,
+        "last_push": "2026-02-19T18:17:06Z",
+        "days_since_last_push": 303,
+        "activity_status": "slow/stale (>180d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "Self-hosted OSM Overpass QL query engine for substations, lines and poles.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/drolbr/Overpass-API"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/drolbr/Overpass-API"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/drolbr/Overpass-API/blob/master/README"
+          }
+        ]
+      },
+      {
+        "category": "Geospatial Power Grid & City Infrastructure",
+        "category_id": 1,
+        "repo_name": "PowerGridModel/power-grid-model",
+        "github_url": "https://github.com/PowerGridModel/power-grid-model",
+        "language": "C++",
+        "license": "MPL-2.0",
+        "approx_stars": 266,
+        "last_push": "2026-12-18T10:46:10Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "SDK/library",
+        "why_included": "C++/Python distribution-grid load-flow, short-circuit and state-estimation engine.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/PowerGridModel/power-grid-model"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/PowerGridModel/power-grid-model"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/PowerGridModel/power-grid-model/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Geospatial Power Grid & City Infrastructure",
+        "category_id": 1,
+        "repo_name": "gridstatus/gridstatus",
+        "github_url": "https://github.com/gridstatus/gridstatus",
+        "language": "Python",
+        "license": "BSD-3-Clause",
+        "approx_stars": 461,
+        "last_push": "2026-12-17T21:56:31Z",
+        "days_since_last_push": 2,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "MCP mentioned, HTTP/REST/GraphQL API, SDK/library",
+        "why_included": "Python client + documented MCP server for ISO/RTO load, price and outage data.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/gridstatus/gridstatus"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/gridstatus/gridstatus"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/gridstatus/gridstatus/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Geospatial Power Grid & City Infrastructure",
+        "category_id": 1,
+        "repo_name": "microsoft/GlobalMLBuildingFootprints",
+        "github_url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+        "language": "Python",
+        "license": "CDLA Permissive 2.0 (LICENSE; API reports Other)",
+        "approx_stars": 2022,
+        "last_push": "2026-11-18T15:55:02Z",
+        "days_since_last_push": 31,
+        "activity_status": "moderate (31-90d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "Global open building-footprint dataset (CDLA Permissive 2.0 per LICENSE).",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/microsoft/GlobalMLBuildingFootprints"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/microsoft/GlobalMLBuildingFootprints/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Geospatial Power Grid & City Infrastructure",
+        "category_id": 1,
+        "repo_name": "3dcitydb/3dcitydb",
+        "github_url": "https://github.com/3dcitydb/3dcitydb",
+        "language": "PLpgSQL",
+        "license": "Apache-2.0",
+        "approx_stars": 494,
+        "last_push": "2026-12-18T09:28:49Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "PostgreSQL/PostGIS CityGML 3D city model store.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/3dcitydb/3dcitydb"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/3dcitydb/3dcitydb"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/3dcitydb/3dcitydb/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Geospatial Power Grid & City Infrastructure",
+        "category_id": 1,
+        "repo_name": "OvertureMaps/overturemaps-py",
+        "github_url": "https://github.com/OvertureMaps/overturemaps-py",
+        "language": "Python",
+        "license": "MIT",
+        "approx_stars": 285,
+        "last_push": "2026-12-18T20:14:58Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "CLI, SDK/library",
+        "why_included": "Official Python CLI for Overture buildings, roads and places on S3 via DuckDB.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/OvertureMaps/overturemaps-py"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/OvertureMaps/overturemaps-py"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/OvertureMaps/overturemaps-py/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Geospatial Power Grid & City Infrastructure",
+        "category_id": 1,
+        "repo_name": "osm2pgsql-dev/osm2pgsql",
+        "github_url": "https://github.com/osm2pgsql-dev/osm2pgsql",
+        "language": "C++",
+        "license": "GPL-2.0",
+        "approx_stars": 1692,
+        "last_push": "2026-12-15T18:52:11Z",
+        "days_since_last_push": 4,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "OSM extract loader into PostgreSQL/PostGIS for offline utility asset queries.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/osm2pgsql-dev/osm2pgsql"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/osm2pgsql-dev/osm2pgsql"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/osm2pgsql-dev/osm2pgsql/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Geospatial Power Grid & City Infrastructure",
+        "category_id": 1,
+        "repo_name": "electricitymaps/electricitymaps-contrib",
+        "github_url": "https://github.com/electricitymaps/electricitymaps-contrib",
+        "language": "Python",
+        "license": "AGPL-3.0",
+        "approx_stars": 4059,
+        "last_push": "2026-12-18T13:09:55Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "Maintained parsers for grid production, exchange and price feeds.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/electricitymaps/electricitymaps-contrib"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/electricitymaps/electricitymaps-contrib"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/electricitymaps/electricitymaps-contrib/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Zero-Cost Lead, Maps & Talent Scrapers (MCP-Ready)",
+        "category_id": 2,
+        "repo_name": "apify/apify-mcp-server",
+        "github_url": "https://github.com/apify/apify-mcp-server",
+        "language": "TypeScript",
+        "license": "MIT",
+        "approx_stars": 21643,
+        "last_push": "2026-12-18T21:07:48Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "MCP mentioned, CLI, SDK/library",
+        "why_included": "Hosted MCP endpoint exposing Apify scrapers (maps/search/e-commerce); compute runs on paid Apify cloud.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/apify/apify-mcp-server"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/apify/apify-mcp-server"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/apify/apify-mcp-server/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Zero-Cost Lead, Maps & Talent Scrapers (MCP-Ready)",
+        "category_id": 2,
+        "repo_name": "tavily-ai/tavily-mcp",
+        "github_url": "https://github.com/tavily-ai/tavily-mcp",
+        "language": "TypeScript",
+        "license": "MIT",
+        "approx_stars": 2533,
+        "last_push": "2026-12-12T17:42:03Z",
+        "days_since_last_push": 7,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "MCP mentioned, CLI",
+        "why_included": "MCP search/extract/map/crawl server; requires Tavily API key (paid cloud, free tier unverified).",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/tavily-ai/tavily-mcp"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/tavily-ai/tavily-mcp"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/tavily-ai/tavily-mcp/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Zero-Cost Lead, Maps & Talent Scrapers (MCP-Ready)",
+        "category_id": 2,
+        "repo_name": "PuerkitoBio/goquery",
+        "github_url": "https://github.com/PuerkitoBio/goquery",
+        "language": "Go",
+        "license": "BSD-3-Clause",
+        "approx_stars": 15004,
+        "last_push": "2026-12-15T15:35:53Z",
+        "days_since_last_push": 4,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "CLI",
+        "why_included": "Go HTML selector/parser library for contact and listing extraction.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/PuerkitoBio/goquery"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/PuerkitoBio/goquery"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/PuerkitoBio/goquery/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Zero-Cost Lead, Maps & Talent Scrapers (MCP-Ready)",
+        "category_id": 2,
+        "repo_name": "cheeriojs/cheerio",
+        "github_url": "https://github.com/cheeriojs/cheerio",
+        "language": "TypeScript",
+        "license": "MIT",
+        "approx_stars": 30572,
+        "last_push": "2026-12-19T23:20:28Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "SDK/library",
+        "why_included": "TypeScript HTML/XML parser for email/phone/address extraction after fetching.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/cheeriojs/cheerio"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/cheeriojs/cheerio"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/cheeriojs/cheerio/blob/main/Readme.md"
+          }
+        ]
+      },
+      {
+        "category": "Zero-Cost Lead, Maps & Talent Scrapers (MCP-Ready)",
+        "category_id": 2,
+        "repo_name": "apify/crawlee",
+        "github_url": "https://github.com/apify/crawlee",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "approx_stars": 26798,
+        "last_push": "2026-12-19T07:50:59Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "CLI, SDK/library",
+        "why_included": "TypeScript crawler/browser-automation library; README markets evading bot protections — enforce public-data policy.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/apify/crawlee"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/apify/crawlee"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/apify/crawlee/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Pure-Rust Embedded Graph + Vector Databases",
+        "category_id": 3,
+        "repo_name": "qdrant/qdrant",
+        "github_url": "https://github.com/qdrant/qdrant",
+        "language": "Rust",
+        "license": "Apache-2.0",
+        "approx_stars": 36101,
+        "last_push": "2026-12-19T12:42:24Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "HTTP/REST/GraphQL API",
+        "why_included": "Rust high-performance vector DB with REST/gRPC, HNSW, Docker; server/cloud oriented.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/qdrant/qdrant"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/qdrant/qdrant"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/qdrant/qdrant/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Pure-Rust Embedded Graph + Vector Databases",
+        "category_id": 3,
+        "repo_name": "asg017/sqlite-vec",
+        "github_url": "https://github.com/asg017/sqlite-vec",
+        "language": "C",
+        "license": "Apache-2.0",
+        "approx_stars": 8312,
+        "last_push": "2026-05-18T06:50:45Z",
+        "days_since_last_push": 215,
+        "activity_status": "slow/stale (>180d)",
+        "interface_hint": "SDK/library",
+        "why_included": "SQLite vector-search extension (C); pre-v1, last push 2026-05-18; SQL-only.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/asg017/sqlite-vec"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/asg017/sqlite-vec"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/asg017/sqlite-vec/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Pure-Rust Embedded Graph + Vector Databases",
+        "category_id": 3,
+        "repo_name": "oxigraph/oxigraph",
+        "github_url": "https://github.com/oxigraph/oxigraph",
+        "language": "Rust",
+        "license": "Apache-2.0",
+        "approx_stars": 2125,
+        "last_push": "2026-12-19T19:41:00Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "CLI",
+        "why_included": "Rust embedded SPARQL/RDF graph DB with HTTP endpoint and Python/JS bindings.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/oxigraph/oxigraph"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/oxigraph/oxigraph"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/oxigraph/oxigraph/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Pure-Rust Embedded Graph + Vector Databases",
+        "category_id": 3,
+        "repo_name": "geoarrow/geoarrow-rs",
+        "github_url": "https://github.com/geoarrow/geoarrow-rs",
+        "language": "Rust",
+        "license": "Apache-2.0",
+        "approx_stars": 434,
+        "last_push": "2026-11-23T20:13:56Z",
+        "days_since_last_push": 26,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "Rust/Python/WASM GeoArrow geometry kernels; library only.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/geoarrow/geoarrow-rs"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/geoarrow/geoarrow-rs"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/geoarrow/geoarrow-rs/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Pure-Rust Embedded Graph + Vector Databases",
+        "category_id": 3,
+        "repo_name": "unum-cloud/USearch",
+        "github_url": "https://github.com/unum-cloud/USearch",
+        "language": "C++",
+        "license": "Apache-2.0",
+        "approx_stars": 4436,
+        "last_push": "2026-12-20T01:08:59Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "MCP mentioned, CLI, SDK/library",
+        "why_included": "C++ proximity-graph vector/geospatial search with SDKs; broad performance claims unverified.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/unum-cloud/USearch"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/unum-cloud/USearch"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/unum-cloud/USearch/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Always-On Agent Swarm & Task Orchestration",
+        "category_id": 4,
+        "repo_name": "temporalio/temporal",
+        "github_url": "https://github.com/temporalio/temporal",
+        "language": "Go",
+        "license": "MIT",
+        "approx_stars": 25169,
+        "last_push": "2026-12-20T01:17:21Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "CLI",
+        "why_included": "Go durable workflow/orchestration service (MIT); CLI/SDKs, no native MCP listed.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/temporalio/temporal"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/temporalio/temporal"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/temporalio/temporal/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Always-On Agent Swarm & Task Orchestration",
+        "category_id": 4,
+        "repo_name": "triggerdotdev/trigger.dev",
+        "github_url": "https://github.com/triggerdotdev/trigger.dev",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "approx_stars": 16986,
+        "last_push": "2026-12-18T11:03:12Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "MCP mentioned, HTTP/REST/GraphQL API, CLI",
+        "why_included": "TypeScript durable AI-agent workflows with MCP/API/CLI/Docker (Apache-2.0).",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/triggerdotdev/trigger.dev"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/triggerdotdev/trigger.dev"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/triggerdotdev/trigger.dev/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Always-On Agent Swarm & Task Orchestration",
+        "category_id": 4,
+        "repo_name": "ChromeDevTools/chrome-devtools-mcp",
+        "github_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "language": "TypeScript",
+        "license": "BSD-3-Clause",
+        "approx_stars": 63969,
+        "last_push": "2026-12-18T13:00:55Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "MCP mentioned, CLI, SDK/library",
+        "why_included": "MCP server/CLI exposing Chrome DevTools over CDP for agent browser debugging.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/ChromeDevTools/chrome-devtools-mcp"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Always-On Agent Swarm & Task Orchestration",
+        "category_id": 4,
+        "repo_name": "superradcompany/microsandbox",
+        "github_url": "https://github.com/superradcompany/microsandbox",
+        "language": "Rust",
+        "license": "Apache-2.0",
+        "approx_stars": 9500,
+        "last_push": "2026-12-19T07:44:00Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "MCP mentioned, CLI, SDK/library",
+        "why_included": "Rust local microVM runtime with MCP, CLI and SDK for untrusted agent code.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/superradcompany/microsandbox"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/superradcompany/microsandbox"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/superradcompany/microsandbox/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Always-On Agent Swarm & Task Orchestration",
+        "category_id": 4,
+        "repo_name": "tbxark/mcp-proxy",
+        "github_url": "https://github.com/tbxark/mcp-proxy",
+        "language": "Go",
+        "license": "MIT",
+        "approx_stars": 758,
+        "last_push": "2026-12-14T01:41:13Z",
+        "days_since_last_push": 6,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "MCP mentioned",
+        "why_included": "Go MCP aggregator/proxy exposing many downstream MCP servers behind one endpoint.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/tbxark/mcp-proxy"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/tbxark/mcp-proxy"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/tbxark/mcp-proxy/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Always-On Agent Swarm & Task Orchestration",
+        "category_id": 4,
+        "repo_name": "browser-use/browser-use",
+        "github_url": "https://github.com/browser-use/browser-use",
+        "language": "Python",
+        "license": "MIT",
+        "approx_stars": 123935,
+        "last_push": "2026-12-16T19:51:26Z",
+        "days_since_last_push": 3,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "MCP mentioned, CLI, SDK/library",
+        "why_included": "Autonomous browser agent (MIT, 123k stars); README markets stealth/bot-wall evasion — public-data-only policy needed.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/browser-use/browser-use"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/browser-use/browser-use"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/browser-use/browser-use/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Always-On Agent Swarm & Task Orchestration",
+        "category_id": 4,
+        "repo_name": "browserbase/stagehand",
+        "github_url": "https://github.com/browserbase/stagehand",
+        "language": "TypeScript",
+        "license": "MIT",
+        "approx_stars": 26374,
+        "last_push": "2026-12-19T20:27:38Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "MCP mentioned, CLI, SDK/library",
+        "why_included": "TypeScript browser-agent SDK with MCP/CLI; Browserbase cloud optional paid.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/browserbase/stagehand"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/browserbase/stagehand"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/browserbase/stagehand/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+        "category_id": 5,
+        "repo_name": "elevenlabs/elevenlabs-mcp",
+        "github_url": "https://github.com/elevenlabs/elevenlabs-mcp",
+        "language": "Python",
+        "license": "MIT",
+        "approx_stars": 1566,
+        "last_push": "2026-08-20T17:12:11Z",
+        "days_since_last_push": 121,
+        "activity_status": "aging (91-180d)",
+        "interface_hint": "MCP mentioned, SDK/library",
+        "why_included": "Official local ElevenLabs MCP server; README marks it deprecated in favor of hosted MCP.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/elevenlabs/elevenlabs-mcp"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/elevenlabs/elevenlabs-mcp"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/elevenlabs/elevenlabs-mcp/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+        "category_id": 5,
+        "repo_name": "elevenlabs/elevenlabs-js",
+        "github_url": "https://github.com/elevenlabs/elevenlabs-js",
+        "language": "TypeScript",
+        "license": "MIT",
+        "approx_stars": 456,
+        "last_push": "2026-12-18T11:42:50Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "HTTP/REST/GraphQL API, CLI, SDK/library",
+        "why_included": "Official ElevenLabs TypeScript/Node REST+WebSocket SDK.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/elevenlabs/elevenlabs-js"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/elevenlabs/elevenlabs-js"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/elevenlabs/elevenlabs-js/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+        "category_id": 5,
+        "repo_name": "hexgrad/kokoro",
+        "github_url": "https://github.com/hexgrad/kokoro",
+        "language": "JavaScript",
+        "license": "Apache-2.0",
+        "approx_stars": 10911,
+        "last_push": "2025-08-06T22:28:53Z",
+        "days_since_last_push": 500,
+        "activity_status": "slow/stale (>180d)",
+        "interface_hint": "SDK/library",
+        "why_included": "Apache-2.0 local 82M-parameter TTS engine (Python; pushed 2025-08-06).",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/hexgrad/kokoro"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/hexgrad/kokoro"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/hexgrad/kokoro/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+        "category_id": 5,
+        "repo_name": "SYSTRAN/faster-whisper",
+        "github_url": "https://github.com/SYSTRAN/faster-whisper",
+        "language": "Python",
+        "license": "MIT",
+        "approx_stars": 27628,
+        "last_push": "2026-12-19T18:49:45Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "CLI, SDK/library",
+        "why_included": "MIT self-hosted CTranslate2 Whisper ASR; README claims up to 4x speedup (hardware-dependent).",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/SYSTRAN/faster-whisper"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/SYSTRAN/faster-whisper"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/SYSTRAN/faster-whisper/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+        "category_id": 5,
+        "repo_name": "ggml-org/whisper.cpp",
+        "github_url": "https://github.com/ggml-org/whisper.cpp",
+        "language": "C++",
+        "license": "MIT",
+        "approx_stars": 56274,
+        "last_push": "2026-12-11T11:43:49Z",
+        "days_since_last_push": 8,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "CLI, SDK/library",
+        "why_included": "MIT C/C++ offline Whisper inference for edge devices.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/ggml-org/whisper.cpp"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/ggml-org/whisper.cpp"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/ggml-org/whisper.cpp/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+        "category_id": 5,
+        "repo_name": "huggingface/speech-to-speech",
+        "github_url": "https://github.com/huggingface/speech-to-speech",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "approx_stars": 13987,
+        "last_push": "2026-12-18T13:30:24Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "CLI, SDK/library",
+        "why_included": "Open-model speech-to-speech pipeline with CLI/WebSocket; low-latency claim unquantified.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/huggingface/speech-to-speech"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/huggingface/speech-to-speech"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/huggingface/speech-to-speech/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+        "category_id": 5,
+        "repo_name": "kyutai-labs/moshi",
+        "github_url": "https://github.com/kyutai-labs/moshi",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "approx_stars": 11727,
+        "last_push": "2026-09-09T14:37:00Z",
+        "days_since_last_push": 101,
+        "activity_status": "aging (91-180d)",
+        "interface_hint": "CLI, SDK/library",
+        "why_included": "Apache-2.0 full-duplex speech-text model/stack; pushed 2026-09-09.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/kyutai-labs/moshi"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/kyutai-labs/moshi"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/kyutai-labs/moshi/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+        "category_id": 5,
+        "repo_name": "drachtio/drachtio-server",
+        "github_url": "https://github.com/drachtio/drachtio-server",
+        "language": "C++",
+        "license": "MIT",
+        "approx_stars": 341,
+        "last_push": "2026-12-08T12:30:40Z",
+        "days_since_last_push": 11,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "CLI",
+        "why_included": "MIT C++ SIP server controlled via Node.js apps.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/drachtio/drachtio-server"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/drachtio/drachtio-server"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/drachtio/drachtio-server/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Voice Nerve Center (ElevenLabs + Sub-200ms Telephony)",
+        "category_id": 5,
+        "repo_name": "streamcoreai/streamcore-server",
+        "github_url": "https://github.com/streamcoreai/streamcore-server",
+        "language": "Go",
+        "license": "Apache-2.0",
+        "approx_stars": 258,
+        "last_push": "2026-12-12T13:31:58Z",
+        "days_since_last_push": 7,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "CLI, SDK/library",
+        "why_included": "Go WHIP WebRTC/SIP streaming server with barge-in and STT/LLM/TTS; sub-200ms claim unverified.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/streamcoreai/streamcore-server"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/streamcoreai/streamcore-server"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/streamcoreai/streamcore-server/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Outbound, Ads, Content & Review Loops",
+        "category_id": 6,
+        "repo_name": "knadh/listmonk",
+        "github_url": "https://github.com/knadh/listmonk",
+        "language": "Go",
+        "license": "AGPL-3.0",
+        "approx_stars": 24763,
+        "last_push": "2026-12-19T02:14:51Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "Go single-binary newsletter/mailing-list manager with REST API and Docker.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/knadh/listmonk"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/knadh/listmonk"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/knadh/listmonk/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Outbound, Ads, Content & Review Loops",
+        "category_id": 6,
+        "repo_name": "postalserver/postal",
+        "github_url": "https://github.com/postalserver/postal",
+        "language": "Ruby",
+        "license": "MIT",
+        "approx_stars": 17045,
+        "last_push": "2026-12-18T19:04:00Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "MIT Ruby self-hosted SMTP mail delivery platform; Ruby stack.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/postalserver/postal"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/postalserver/postal"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/postalserver/postal/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Outbound, Ads, Content & Review Loops",
+        "category_id": 6,
+        "repo_name": "useplunk/plunk",
+        "github_url": "https://github.com/useplunk/plunk",
+        "language": "TypeScript",
+        "license": "AGPL-3.0",
+        "approx_stars": 5679,
+        "last_push": "2026-12-19T21:38:39Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "AGPL-3.0 TypeScript email platform with REST API; cloud cited at €0.001/email.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/useplunk/plunk"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/useplunk/plunk"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/useplunk/plunk/blob/next/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Outbound, Ads, Content & Review Loops",
+        "category_id": 6,
+        "repo_name": "TryGhost/Ghost",
+        "github_url": "https://github.com/TryGhost/Ghost",
+        "language": "TypeScript",
+        "license": "MIT",
+        "approx_stars": 56066,
+        "last_push": "2026-12-20T02:23:38Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "CLI, SDK/library",
+        "why_included": "MIT TypeScript publishing/newsletter platform with REST Admin/Content APIs.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/TryGhost/Ghost"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/TryGhost/Ghost"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/TryGhost/Ghost/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Outbound, Ads, Content & Review Loops",
+        "category_id": 6,
+        "repo_name": "payloadcms/payload",
+        "github_url": "https://github.com/payloadcms/payload",
+        "language": "TypeScript",
+        "license": "MIT",
+        "approx_stars": 46341,
+        "last_push": "2026-12-19T19:38:13Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "HTTP/REST/GraphQL API",
+        "why_included": "MIT TypeScript headless CMS with REST/GraphQL/local API; approval flows need custom roles.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/payloadcms/payload"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/payloadcms/payload"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/payloadcms/payload/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Outbound, Ads, Content & Review Loops",
+        "category_id": 6,
+        "repo_name": "reviewdog/reviewdog",
+        "github_url": "https://github.com/reviewdog/reviewdog",
+        "language": "Go",
+        "license": "MIT",
+        "approx_stars": 9813,
+        "last_push": "2026-12-19T15:53:59Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "HTTP/REST/GraphQL API, CLI, SDK/library",
+        "why_included": "MIT Go diff-scoped review comment automation (code review, not editorial).",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/reviewdog/reviewdog"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/reviewdog/reviewdog"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/reviewdog/reviewdog/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Outbound, Ads, Content & Review Loops",
+        "category_id": 6,
+        "repo_name": "attainmentlabs/meta-ads-cli",
+        "github_url": "https://github.com/attainmentlabs/meta-ads-cli",
+        "language": "Python",
+        "license": "MIT",
+        "approx_stars": 39,
+        "last_push": "2026-06-19T10:10:04Z",
+        "days_since_last_push": 183,
+        "activity_status": "slow/stale (>180d)",
+        "interface_hint": "MCP mentioned, CLI, SDK/library",
+        "why_included": "Early-stage MIT Python Meta Ads CLI (39 stars) + companion MCP; only ads automation wrapper verified.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/attainmentlabs/meta-ads-cli"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/attainmentlabs/meta-ads-cli"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/attainmentlabs/meta-ads-cli/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Outbound, Ads, Content & Review Loops",
+        "category_id": 6,
+        "repo_name": "AfterShip/email-verifier",
+        "github_url": "https://github.com/AfterShip/email-verifier",
+        "language": "Go",
+        "license": "MIT",
+        "approx_stars": 1674,
+        "last_push": "2026-12-16T09:51:34Z",
+        "days_since_last_push": 3,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "MIT Go email verification library without sending mail.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/AfterShip/email-verifier"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/AfterShip/email-verifier"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/AfterShip/email-verifier/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+        "category_id": 7,
+        "repo_name": "valhalla/valhalla",
+        "github_url": "https://github.com/valhalla/valhalla",
+        "language": "C++",
+        "license": "MIT (COPYING; API reports Other)",
+        "approx_stars": 6580,
+        "last_push": "2026-12-18T16:34:15Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "HTTP/REST/GraphQL API, CLI, SDK/library",
+        "why_included": "C++ OSM routing engine with HTTP API and Docker; COPYING file is MIT (API reports Other).",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/valhalla/valhalla"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/valhalla/valhalla"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/valhalla/valhalla/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+        "category_id": 7,
+        "repo_name": "VROOM-Project/vroom",
+        "github_url": "https://github.com/VROOM-Project/vroom",
+        "language": "C++",
+        "license": "BSD-2-Clause",
+        "approx_stars": 1953,
+        "last_push": "2026-12-18T14:09:22Z",
+        "days_since_last_push": 1,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "CLI",
+        "why_included": "C++20 VRP solver; README 'milliseconds' claim has no benchmark; HTTP API is separate vroom-express.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/VROOM-Project/vroom"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/VROOM-Project/vroom"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/VROOM-Project/vroom/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+        "category_id": 7,
+        "repo_name": "PyVRP/PyVRP",
+        "github_url": "https://github.com/PyVRP/PyVRP",
+        "language": "Python",
+        "license": "MIT",
+        "approx_stars": 753,
+        "last_push": "2026-12-17T20:10:18Z",
+        "days_since_last_push": 2,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "SDK/library",
+        "why_included": "Python MIT VRP solver for pickup-delivery/time-window/multi-depot scheduling; library-only.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/PyVRP/PyVRP"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/PyVRP/PyVRP"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/PyVRP/PyVRP/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+        "category_id": 7,
+        "repo_name": "gorilla/feeds",
+        "github_url": "https://github.com/gorilla/feeds",
+        "language": "Go",
+        "license": "BSD-3-Clause",
+        "approx_stars": 821,
+        "last_push": "2024-06-17T10:41:56Z",
+        "days_since_last_push": 915,
+        "activity_status": "slow/stale (>180d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "Go RSS/Atom/JSON feed library; last push 2024-06-17 (stale).",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/gorilla/feeds"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/gorilla/feeds"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/gorilla/feeds/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+        "category_id": 7,
+        "repo_name": "ranaroussi/yfinance",
+        "github_url": "https://github.com/ranaroussi/yfinance",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "approx_stars": 26208,
+        "last_push": "2026-12-19T12:53:45Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "SDK/library",
+        "why_included": "Python Apache-2.0 unofficial Yahoo Finance client; copper futures quotes possible, no exchange-grade SLA.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/ranaroussi/yfinance"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/ranaroussi/yfinance"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/ranaroussi/yfinance/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+        "category_id": 7,
+        "repo_name": "invoiceninja/invoiceninja",
+        "github_url": "https://github.com/invoiceninja/invoiceninja",
+        "language": "PHP",
+        "license": "Elastic License 2.0 (source-available; API reports Other)",
+        "approx_stars": 10756,
+        "last_push": "2026-12-18T01:53:42Z",
+        "days_since_last_push": 2,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "Source-available PHP invoicing/quote/time-tracking app with documented REST API; Elastic License 2.0 (not OSI open source).",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/invoiceninja/invoiceninja"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/invoiceninja/invoiceninja"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/invoiceninja/invoiceninja/blob/v5-stable/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+        "category_id": 7,
+        "repo_name": "firefly-iii/firefly-iii",
+        "github_url": "https://github.com/firefly-iii/firefly-iii",
+        "language": "PHP",
+        "license": "AGPL-3.0",
+        "approx_stars": 25532,
+        "last_push": "2026-12-19T19:33:17Z",
+        "days_since_last_push": 0,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "no programmatic interface confirmed in README snippet",
+        "why_included": "AGPL-3.0 PHP personal/small-business finance manager; not contractor job costing.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/firefly-iii/firefly-iii"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/firefly-iii/firefly-iii"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/firefly-iii/firefly-iii/blob/main/readme.md"
+          }
+        ]
+      },
+      {
+        "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+        "category_id": 7,
+        "repo_name": "googleapis/google-api-nodejs-client",
+        "github_url": "https://github.com/googleapis/google-api-nodejs-client",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "approx_stars": 12307,
+        "last_push": "2026-12-10T16:22:11Z",
+        "days_since_last_push": 9,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "SDK/library",
+        "why_included": "Official Apache-2.0 Node client for Gmail/Calendar/Drive/Sheets integrations.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/googleapis/google-api-nodejs-client"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/googleapis/google-api-nodejs-client"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/googleapis/google-api-nodejs-client/blob/main/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+        "category_id": 7,
+        "repo_name": "exceljs/exceljs",
+        "github_url": "https://github.com/exceljs/exceljs",
+        "language": "JavaScript",
+        "license": "MIT",
+        "approx_stars": 15537,
+        "last_push": "2025-01-21T16:00:46Z",
+        "days_since_last_push": 697,
+        "activity_status": "slow/stale (>180d)",
+        "interface_hint": "SDK/library",
+        "why_included": "MIT JavaScript XLSX workbook library; last push 2025-01-21.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/exceljs/exceljs"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/exceljs/exceljs"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/exceljs/exceljs/blob/master/README.md"
+          }
+        ]
+      },
+      {
+        "category": "Autonomous Ops (Hiring, Routing, Margin/Material Pricing, Finance)",
+        "category_id": 7,
+        "repo_name": "scrapy/scrapy",
+        "github_url": "https://github.com/scrapy/scrapy",
+        "language": "Python",
+        "license": "BSD-3-Clause",
+        "approx_stars": 65950,
+        "last_push": "2026-12-16T19:36:07Z",
+        "days_since_last_push": 3,
+        "activity_status": "active (<=30d)",
+        "interface_hint": "SDK/library",
+        "why_included": "BSD-3 Python scraping framework usable as a general price-page extraction base.",
+        "evidence": [
+          {
+            "label": "GitHub repository API",
+            "url": "https://api.github.com/repos/scrapy/scrapy"
+          },
+          {
+            "label": "GitHub repository",
+            "url": "https://github.com/scrapy/scrapy"
+          },
+          {
+            "label": "README",
+            "url": "https://github.com/scrapy/scrapy/blob/master/README.rst"
+          }
+        ]
+      }
+    ],
+    "huggingface_models": [
+      {
+        "model_id": "hexgrad/Kokoro-82M",
+        "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+        "pipeline_tag": "text-to-speech",
+        "license": "apache-2.0",
+        "downloads": 13821354,
+        "likes": 7560,
+        "last_modified": "2025-04-10T18:12:48.000Z",
+        "gated": false,
+        "role_for_anvil": "Local 82M-parameter TTS voice engine; top Hugging Face TTS model by downloads.",
+        "evidence": "https://huggingface.co/api/models/hexgrad/Kokoro-82M"
+      },
+      {
+        "model_id": "ResembleAI/chatterbox",
+        "url": "https://huggingface.co/ResembleAI/chatterbox",
+        "pipeline_tag": "text-to-speech",
+        "license": "mit",
+        "downloads": 4322909,
+        "likes": 1979,
+        "last_modified": "2026-06-10T21:16:06.000Z",
+        "gated": false,
+        "role_for_anvil": "MIT TTS/voice model with 4.3M+ downloads; candidate open voice layer.",
+        "evidence": "https://huggingface.co/api/models/ResembleAI/chatterbox"
+      },
+      {
+        "model_id": "openai/whisper-large-v3-turbo",
+        "url": "https://huggingface.co/openai/whisper-large-v3-turbo",
+        "pipeline_tag": "automatic-speech-recognition",
+        "license": "mit",
+        "downloads": 4426345,
+        "likes": 3553,
+        "last_modified": "2024-10-04T14:51:11.000Z",
+        "gated": false,
+        "role_for_anvil": "MIT multilingual ASR model for call transcription.",
+        "evidence": "https://huggingface.co/api/models/openai/whisper-large-v3-turbo"
+      },
+      {
+        "model_id": "Systran/faster-whisper-small",
+        "url": "https://huggingface.co/Systran/faster-whisper-small",
+        "pipeline_tag": "automatic-speech-recognition",
+        "license": "mit",
+        "downloads": 10512281,
+        "likes": 100,
+        "last_modified": "2023-11-23T10:57:09.000Z",
+        "gated": false,
+        "role_for_anvil": "CTranslate2 Whisper checkpoint backing faster-whisper.",
+        "evidence": "https://huggingface.co/api/models/Systran/faster-whisper-small"
+      },
+      {
+        "model_id": "pyannote/speaker-diarization-3.1",
+        "url": "https://huggingface.co/pyannote/speaker-diarization-3.1",
+        "pipeline_tag": "automatic-speech-recognition",
+        "license": "mit",
+        "downloads": 5729820,
+        "likes": 6191,
+        "last_modified": "2024-05-10T19:43:23.000Z",
+        "gated": "auto",
+        "role_for_anvil": "MIT speaker diarization pipeline; gated (auto approval).",
+        "evidence": "https://huggingface.co/api/models/pyannote/speaker-diarization-3.1"
+      },
+      {
+        "model_id": "ibm-esa-geospatial/TerraMind-1.0-base",
+        "url": "https://huggingface.co/ibm-esa-geospatial/TerraMind-1.0-base",
+        "pipeline_tag": null,
+        "license": "apache-2.0",
+        "downloads": 23532,
+        "likes": 57,
+        "last_modified": "2025-11-03T13:01:54.000Z",
+        "gated": false,
+        "role_for_anvil": "Apache-2.0 geospatial foundation model (satellite/EO).",
+        "evidence": "https://huggingface.co/api/models/ibm-esa-geospatial/TerraMind-1.0-base"
+      },
+      {
+        "model_id": "ibm-nasa-geospatial/Prithvi-EO-2.0-300M",
+        "url": "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-300M",
+        "pipeline_tag": null,
+        "license": "apache-2.0",
+        "downloads": 14134,
+        "likes": 66,
+        "last_modified": "2025-10-09T14:13:40.000Z",
+        "gated": false,
+        "role_for_anvil": "Apache-2.0 NASA/IBM Earth-observation model for land/infrastructure mapping.",
+        "evidence": "https://huggingface.co/api/models/ibm-nasa-geospatial/Prithvi-EO-2.0-300M"
+      },
+      {
+        "model_id": "lerobot/smolvla_base",
+        "url": "https://huggingface.co/lerobot/smolvla_base",
+        "pipeline_tag": "robotics",
+        "license": "apache-2.0",
+        "downloads": 75557,
+        "likes": 514,
+        "last_modified": "2026-10-06T13:57:08.000Z",
+        "gated": false,
+        "role_for_anvil": "Apache-2.0 robotics vision-language-action base model.",
+        "evidence": "https://huggingface.co/api/models/lerobot/smolvla_base"
+      },
+      {
+        "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+        "pipeline_tag": "sentence-similarity",
+        "license": "apache-2.0",
+        "downloads": 143863993,
+        "likes": 5941,
+        "last_modified": "2026-06-01T06:29:13.000Z",
+        "gated": false,
+        "role_for_anvil": "Apache-2.0 embedding model for local semantic search/neural mapping.",
+        "evidence": "https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2"
+      },
+      {
+        "model_id": "kyutai/moshiko-pytorch-bf16",
+        "url": "https://huggingface.co/kyutai/moshiko-pytorch-bf16",
+        "pipeline_tag": null,
+        "license": "cc-by-4.0",
+        "downloads": 351864,
+        "likes": 270,
+        "last_modified": "2024-09-18T12:46:23.000Z",
+        "gated": false,
+        "role_for_anvil": "CC-BY-4.0 Moshi speech-to-speech model checkpoint.",
+        "evidence": "https://huggingface.co/api/models/kyutai/moshiko-pytorch-bf16"
+      }
+    ],
+    "npm_packages": [
+      {
+        "package": "next-sitemap",
+        "url": "https://www.npmjs.com/package/next-sitemap",
+        "version": "4.2.3",
+        "license": "MIT",
+        "modified": "2023-09-06T07:11:27.385Z",
+        "repo": "https://github.com/iamvishnusankar/next-sitemap",
+        "role_for_anvil": "Sitemap/robots generator",
+        "evidence": "https://registry.npmjs.org/next-sitemap"
+      },
+      {
+        "package": "@playwright/mcp",
+        "url": "https://www.npmjs.com/package/@playwright/mcp",
+        "version": "0.0.88",
+        "license": "Apache-2.0",
+        "modified": "2026-12-17T23:32:35.535Z",
+        "repo": "https://github.com/microsoft/playwright-mcp",
+        "role_for_anvil": "Playwright MCP server",
+        "evidence": "https://registry.npmjs.org/@playwright/mcp"
+      },
+      {
+        "package": "firecrawl-mcp",
+        "url": "https://www.npmjs.com/package/firecrawl-mcp",
+        "version": "3.46.0",
+        "license": "MIT",
+        "modified": "2026-12-19T01:36:32.460Z",
+        "repo": "https://github.com/firecrawl/firecrawl-mcp-server",
+        "role_for_anvil": "Firecrawl MCP server",
+        "evidence": "https://registry.npmjs.org/firecrawl-mcp"
+      },
+      {
+        "package": "@postiz/node",
+        "url": "https://www.npmjs.com/package/@postiz/node",
+        "version": "1.0.8",
+        "license": "AGPL-3.0",
+        "modified": "2025-07-27T06:10:00.036Z",
+        "repo": "https://github.com/gitroomhq/postiz-app",
+        "role_for_anvil": "Postiz Node SDK",
+        "evidence": "https://registry.npmjs.org/@postiz/node"
+      },
+      {
+        "package": "@elevenlabs/elevenlabs-js",
+        "url": "https://www.npmjs.com/package/@elevenlabs/elevenlabs-js",
+        "version": "2.85.0",
+        "license": "MIT",
+        "modified": "2026-12-17T14:39:53.831Z",
+        "repo": "https://github.com/elevenlabs/elevenlabs-js",
+        "role_for_anvil": "ElevenLabs JS SDK",
+        "evidence": "https://registry.npmjs.org/@elevenlabs/elevenlabs-js"
+      },
+      {
+        "package": "@spider-rs/spider-rs",
+        "url": "https://www.npmjs.com/package/@spider-rs/spider-rs",
+        "version": "0.0.163",
+        "license": "MIT",
+        "modified": "2026-01-24T02:18:09.035Z",
+        "repo": "https://github.com/spider-rs/spider-nodejs",
+        "role_for_anvil": "Spider Node bindings",
+        "evidence": "https://registry.npmjs.org/@spider-rs/spider-rs"
+      },
+      {
+        "package": "@lancedb/lancedb",
+        "url": "https://www.npmjs.com/package/@lancedb/lancedb",
+        "version": "0.42.1",
+        "license": "Apache-2.0",
+        "modified": "2026-12-17T07:20:42.427Z",
+        "repo": "https://github.com/lancedb/lancedb",
+        "role_for_anvil": "LanceDB Node bindings",
+        "evidence": "https://registry.npmjs.org/@lancedb/lancedb"
+      },
+      {
+        "package": "sqlite-vec",
+        "url": "https://www.npmjs.com/package/sqlite-vec",
+        "version": "0.1.9",
+        "license": "MIT OR Apache",
+        "modified": "2026-05-18T06:54:12.670Z",
+        "repo": "https://github.com/asg017/sqlite-vec",
+        "role_for_anvil": "SQLite vector extension",
+        "evidence": "https://registry.npmjs.org/sqlite-vec"
+      },
+      {
+        "package": "exceljs",
+        "url": "https://www.npmjs.com/package/exceljs",
+        "version": "4.4.0",
+        "license": "MIT",
+        "modified": "2024-12-20T09:47:37.162Z",
+        "repo": "https://github.com/exceljs/exceljs",
+        "role_for_anvil": "XLSX workbook library",
+        "evidence": "https://registry.npmjs.org/exceljs"
+      },
+      {
+        "package": "googleapis",
+        "url": "https://www.npmjs.com/package/googleapis",
+        "version": "191.0.0",
+        "license": "Apache-2.0",
+        "modified": "2026-12-04T19:05:44.388Z",
+        "repo": "https://github.com/googleapis/google-api-nodejs-client",
+        "role_for_anvil": "Google Workspace REST client",
+        "evidence": "https://registry.npmjs.org/googleapis"
+      },
+      {
+        "package": "@modelcontextprotocol/sdk",
+        "url": "https://www.npmjs.com/package/@modelcontextprotocol/sdk",
+        "version": "1.32.3",
+        "license": "MIT",
+        "modified": "2026-12-17T18:51:28.616Z",
+        "repo": "https://github.com/modelcontextprotocol/typescript-sdk",
+        "role_for_anvil": "Official MCP TypeScript SDK",
+        "evidence": "https://registry.npmjs.org/@modelcontextprotocol/sdk"
+      },
+      {
+        "package": "duckdb",
+        "url": "https://www.npmjs.com/package/duckdb",
+        "version": "1.4.4",
+        "license": "MIT",
+        "modified": "2026-01-30T16:12:44.023Z",
+        "repo": "https://github.com/duckdb/duckdb-node",
+        "role_for_anvil": "DuckDB Node bindings",
+        "evidence": "https://registry.npmjs.org/duckdb"
+      }
+    ],
+    "crates_packages": [
+      {
+        "crate": "grafeo",
+        "url": "https://crates.io/crates/grafeo",
+        "version": "0.6.3",
+        "license": "Apache-2.0",
+        "downloads": 47960,
+        "recent_downloads": 25858,
+        "updated_at": "2026-11-15T19:58:48.144282Z",
+        "repository": "https://github.com/GrafeoDB/grafeo",
+        "evidence": "https://crates.io/api/v1/crates/grafeo"
+      },
+      {
+        "crate": "overgraph",
+        "url": "https://crates.io/crates/overgraph",
+        "version": "0.18.2",
+        "license": "MIT OR Apache-2.0",
+        "downloads": 1862,
+        "recent_downloads": 1015,
+        "updated_at": "2026-11-27T17:43:56.444133Z",
+        "repository": "https://github.com/Bhensley5/overgraph",
+        "evidence": "https://crates.io/api/v1/crates/overgraph"
+      },
+      {
+        "crate": "petgraph",
+        "url": "https://crates.io/crates/petgraph",
+        "version": "0.8.3",
+        "license": "MIT OR Apache-2.0",
+        "downloads": 697750403,
+        "recent_downloads": 180868858,
+        "updated_at": "2025-09-30T13:16:04.011947Z",
+        "repository": "https://github.com/petgraph/petgraph",
+        "evidence": "https://crates.io/api/v1/crates/petgraph"
+      },
+      {
+        "crate": "lancedb",
+        "url": "https://crates.io/crates/lancedb",
+        "version": "0.42.1",
+        "license": "Apache-2.0",
+        "downloads": 3169351,
+        "recent_downloads": 1898609,
+        "updated_at": "2026-11-30T21:24:55.51534Z",
+        "repository": "https://github.com/lancedb/lancedb",
+        "evidence": "https://crates.io/api/v1/crates/lancedb"
+      },
+      {
+        "crate": "spider",
+        "url": "https://crates.io/crates/spider",
+        "version": "2.54.10",
+        "license": "MIT",
+        "downloads": 2150849,
+        "recent_downloads": 62643,
+        "updated_at": "2026-12-13T11:52:17.509127Z",
+        "repository": "https://github.com/spider-rs/spider",
+        "evidence": "https://crates.io/api/v1/crates/spider"
+      },
+      {
+        "crate": "vrp-core",
+        "url": "https://crates.io/crates/vrp-core",
+        "version": "1.25.0",
+        "license": "Apache-2.0",
+        "downloads": 134450,
+        "recent_downloads": 12430,
+        "updated_at": "2024-11-10T19:32:10.932662Z",
+        "repository": "https://github.com/reinterpretcat/vrp",
+        "evidence": "https://crates.io/api/v1/crates/vrp-core"
+      },
+      {
+        "crate": "vrp-cli",
+        "url": "https://crates.io/crates/vrp-cli",
+        "version": "1.25.0",
+        "license": "Apache-2.0",
+        "downloads": 98105,
+        "recent_downloads": 1038,
+        "updated_at": "2024-11-10T19:34:18.492403Z",
+        "repository": "https://github.com/reinterpretcat/vrp",
+        "evidence": "https://crates.io/api/v1/crates/vrp-cli"
+      },
+      {
+        "crate": "check-if-email-exists",
+        "url": "https://crates.io/crates/check-if-email-exists",
+        "version": "0.11.11",
+        "license": "MIT",
+        "downloads": 268562,
+        "recent_downloads": 26875,
+        "updated_at": "2026-10-30T21:08:25.819349Z",
+        "repository": "https://github.com/reacherhq/check-if-email-exists",
+        "evidence": "https://crates.io/api/v1/crates/check-if-email-exists"
+      },
+      {
+        "crate": "webrtc",
+        "url": "https://crates.io/crates/webrtc",
+        "version": "0.21.4",
+        "license": "MIT/Apache-2.0",
+        "downloads": 11470212,
+        "recent_downloads": 4670070,
+        "updated_at": "2026-12-14T00:48:30.089463Z",
+        "repository": "https://github.com/webrtc-rs/webrtc",
+        "evidence": "https://crates.io/api/v1/crates/webrtc"
+      }
+    ]
+  },
+  "gaps_and_flags": [
+    "Named-seed canonicalization: `open-energy-transition/Oh-my-Grid` redirects to `open-energy-transition/MapYourGrid` (website/campaign repo, not a solver); `pandapower/pandapower` is 404, canonical repo is `e2nIEE/pandapower`; `Paperclip` = `paperclipai/paperclip`; `Hermes` = `NousResearch/hermes-agent`.",
+    "Cold email gap: no verified open-source repo exposes built-in SMTP rotation + mailbox warmup + sequencing in one engine. Sellbird has sequencing + approval-gated Gmail/Microsoft 365/SMTP sending and verification, but warmup relies on third-party TrulyInbox and no SMTP rotation was found.",
+    "Ads automation gap: only `attainmentlabs/meta-ads-cli` (39 stars, MIT, early-stage independent, pushed 2026-06-19) surfaced as an ads-campaign wrapper; no mature open-source ad automation wrapper verified.",
+    "Copper/switchgear price scraper gap: no credible active repo specifically scrapes copper, wire or switchgear supplier pricing. `chromedp/chromedp` is a generic JS-portal driver; `ranaroussi/yfinance` can pull copper futures quotes but is an unofficial Yahoo feed with no SLA.",
+    "Programmatic `/jobs` XML feed gap: `iamvishnusankar/next-sitemap` generates sitemap.xml/robots.txt only (Next.js-specific, last push 2026-05-13). `gorilla/feeds` (RSS/Atom/JSON) is stale (last push 2024-06-17); no credible active `/jobs` XML feed generator found. `plin-code/job-boards-personio` was too small/unproven to curate.",
+    "Permit scraper gap: no dedicated municipal-permit scraper surfaced; `spider-rs/spider`, `gocolly/colly`, `speedyapply/JobSpy` and MCP fetch/scrape servers are generic primitives to build one.",
+    "Standalone website email/phone extractor gap: no dedicated extractor repo surfaced; `gosom/google-maps-scraper` (website email extraction option), `firecrawl-mcp`, `colly` + `cheerio`/`goquery` cover the pieces.",
+    "Latency claims: no independent benchmarks for the Category 5 sub-200ms telephony target. `livekit/agents`, `pipecat`, `livekit/livekit` and `webrtc-rs` cite no end-to-end latency numbers; ElevenLabs latency/pricing is host-metered and unverified. Numeric claims found: Spider 100k loopback pages/3.9s on M1 Max (loopback only), WebRTC-RS DTLS record encryption 1.015µs→262ns (microbenchmark), Overgraph 'sub-microsecond reads' (vendor claim, no hardware/benchmark link), VROOM 'milliseconds' (unverified), Windmill 'fastest orchestrator' (unverified), Colly 'Lightning Fast' (unverified).",
+    "License caveats: `invoiceninja/invoiceninja` is Elastic License 2.0 (source-available, not OSI); `windmill-labs/windmill` mixes Apache-2.0/AGPL-3.0 with proprietary enterprise features; `twentyhq/twenty` is AGPL-3.0 plus commercial-license files; `NousResearch/hermes-agent` and `e2nIEE/pandapower` and `mautic/mautic` report Other/NOASSERTION on GitHub API but their LICENSE files resolve to MIT / BSD-3-Clause / GPL-3.0; `microsoft/GlobalMLBuildingFootprints` is CDLA Permissive 2.0 data; `valhalla/valhalla` COPYING is MIT while API reports Other.",
+    "Interface/coverage gaps: `openinframap/openinframap`, `open-energy-transition/MapYourGrid` and `bigcapitalhq/bigcapital` have no MCP/REST API documented in their READMEs; several selected tools are libraries/CLI/SQL only (PyPSA, pandapower, petgraph, overgraph, duckdb-spatial, webrtc-rs, vrp, colly, chromedp) and need thin wrappers before agent use. No glue/wiring, deployment or outreach was performed.",
+    "Defensive/public-data scope: offensive tooling was excluded. Two expanded browser tools (`browser-use/browser-use`, `apify/crawlee`) market stealth/bot-wall evasion; they are listed only as expanded candidates with a public-data-only policy warning and were not selected into the core 35."
+  ],
+  "verification_method": "Each entry's GitHub URL resolved via authenticated GET /repos/{owner}/{repo} (stars, SPDX license, language, pushed_at, archived). License files probed for repos whose GitHub license is Other/NOASSERTION. READMEs fetched and scanned for MCP/API/CLI/SDK/WebSocket/Docker/benchmark/pricing/knowledge terms; interface claims cite the README evidence. Registry packages verified via crates.io, npm registry, and huggingface.co APIs. Latency claims flagged as none / vendor claim / cited benchmark; no independent latency testing was performed."
+}

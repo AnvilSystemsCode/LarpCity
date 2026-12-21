@@ -1,0 +1,193 @@
+{
+  "labels": "All figures are illustrative Estimates, not evidence of actual performance.",
+  "currency": "SEK",
+  "offer": {
+    "name": "EV charger installation + load audit",
+    "gross_price_incl_vat": 24900,
+    "vat_rate": 0.25,
+    "deposit_pct": 0.2,
+    "deposit_incl_vat": 4980,
+    "balance_incl_vat": 19920,
+    "refund_credit_incl_vat": 1500,
+    "base_case_rot_gron_teknik": "none claimed; model separately if applicable"
+  },
+  "single_order": {
+    "net_revenue_before_refund": 19920,
+    "refund_net": 1200,
+    "net_revenue_after_refund": 18720,
+    "materials_net": 7200,
+    "field_labor_loaded": 4300,
+    "field_labor_hours": 10,
+    "loaded_hourly_rate": 430,
+    "vehicle_travel": 650,
+    "payment_fees": 390,
+    "warranty_reserve_pct": 0.02,
+    "warranty_reserve": 374.4,
+    "cogs": 12914.4,
+    "gross_contribution": 5805.6,
+    "gross_margin_pct": 31.01,
+    "allocated_cac": 1200,
+    "offer_tooling": 150,
+    "overhead_allocation": 950,
+    "operating_contribution_after_allocations": 3505.6,
+    "operating_margin_pct": 18.73,
+    "quoted": {
+      "net_revenue": 19920,
+      "materials": 6900,
+      "labor_hours": 8,
+      "labor_cost": 3440,
+      "vehicle": 600,
+      "fees": 390,
+      "warranty_reserve": 398.4,
+      "cogs": 11728.4,
+      "gross_contribution": 8191.6,
+      "gross_margin_pct": 41.12
+    },
+    "quoted_vs_actual_gc_variance": -2386.0,
+    "variance_breakdown": {
+      "refund_net": -1200,
+      "materials": -300,
+      "labor": -860,
+      "vehicle": -50,
+      "warranty_reserve_release": 24
+    },
+    "no_refund": {
+      "net_revenue": 19920,
+      "cogs": 12938.4,
+      "gross_contribution": 6981.6,
+      "gross_margin_pct": 35.04,
+      "operating_contribution": 4681.6
+    }
+  },
+  "cohort": {
+    "contractors": 4,
+    "eligible_total": 4000,
+    "treated_n": 3200,
+    "holdout_n": 800,
+    "treated_bookings": 51,
+    "holdout_bookings": 4,
+    "treated_rate": 0.0159375,
+    "holdout_rate": 0.005,
+    "diff_pp": 1.09375,
+    "newcombe_ci_pp": [
+      0.22766670656740387,
+      1.675856767836121
+    ],
+    "fisher_exact_two_sided_p": 0.016257776900308104,
+    "incremental_jobs": 35.0,
+    "incremental_jobs_ci": [
+      7.285334610156924,
+      53.62741657075587
+    ],
+    "avg_net_revenue_per_job": 19322.4,
+    "avg_gross_contribution_per_job": 6395.952,
+    "assumed_refund_rate": 0.03,
+    "attributed_net_revenue": 985442.4,
+    "attributed_gross_contribution": 326193.552,
+    "incremental_net_revenue": 676284.0,
+    "incremental_net_revenue_ci": [
+      140770.15,
+      1036210.39
+    ],
+    "incremental_gross_contribution": 223858.32,
+    "incremental_gross_contribution_ci": [
+      46596.65,
+      342998.38
+    ],
+    "campaign_cost": {
+      "media": 60000,
+      "creative_tooling": 15000,
+      "total": 75000
+    },
+    "net_incremental_contribution": 148858.32,
+    "net_incremental_contribution_ci": [
+      -28403.35,
+      267998.38
+    ],
+    "incremental_cac": 2142.8571428571427,
+    "incremental_cac_ci": [
+      1398.54,
+      10294.65
+    ],
+    "romi_gross": 2.9847776,
+    "net_roi": 1.9847776,
+    "net_roi_ci": [
+      -0.378711327059968,
+      3.5733117636074554
+    ],
+    "attributed_minus_incremental_revenue": 309158.4
+  },
+  "mom": {
+    "baseline_net_revenue": 5000000,
+    "baseline_gross_contribution": 1600000,
+    "baseline_gross_margin_pct": 32.0,
+    "baseline_sm": 100000,
+    "baseline_fixed_overhead": 1100000,
+    "baseline_operating_contribution": 400000,
+    "incremental_revenue_pct": 13.52568,
+    "incremental_revenue_pct_ci": [
+      2.8154,
+      20.7242
+    ],
+    "incremental_gross_contribution_pct": 13.991145,
+    "incremental_gross_contribution_pct_ci": [
+      2.9123,
+      21.4374
+    ],
+    "operating_contribution_after_campaign_pct": 37.21458,
+    "operating_contribution_after_campaign_pct_ci": [
+      -7.1008,
+      66.9996
+    ]
+  },
+  "sensitivity": {
+    "refund_rate": {
+      "0.0": {
+        "gc_per_job": 6981.6,
+        "margin_pct": 35.04
+      },
+      "0.03": {
+        "gc_per_job": 6395.952,
+        "margin_pct": 33.1
+      },
+      "0.08": {
+        "gc_per_job": 5419.9,
+        "margin_pct": 29.57
+      },
+      "0.15": {
+        "gc_per_job": 4053.4,
+        "margin_pct": 23.94
+      }
+    },
+    "sample_size_per_arm_80pct_power_alpha_0.05": {
+      "base2pct_rel20pct": 21110,
+      "base2pct_rel50pct": 3826,
+      "base2pct_rel100pct": 1142,
+      "base5pct_rel20pct": 8159,
+      "base10pct_rel20pct": 3842,
+      "base10pct_rel10pct": 14752
+    }
+  },
+  "stop_rules": {
+    "R0_safety": "any consent/opt-out miss, complaint, policy flag, data incident, unapproved send, gate breach -> immediate stop/rollback",
+    "R1_spend_cap": 75000,
+    "R2_futility_cac_ceiling": 6396,
+    "R3_scale_gate_cac_ceiling": 3198,
+    "R4_quality": {
+      "refund_rate_max": 0.08,
+      "noshow_max": 0.25,
+      "rework_cost_max_pct_net_revenue": 0.05
+    },
+    "R5_contamination": "holdout booking rate >70% of treated or holdout received creative -> stop/invalidate",
+    "R6_capacity": {
+      "lead_time_days_max": 21,
+      "utilization_max": 0.9
+    },
+    "R7_measurement": {
+      "ledger_variance_max": 0.01,
+      "unmatched_payments_max": 0.02
+    },
+    "R8_claim_gate": "no proven/ROI/20pct/MoM copy before Gate E",
+    "R9_peeking": "one pre-registered interim look at 50% spend"
+  }
+}

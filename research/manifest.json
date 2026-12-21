@@ -1,0 +1,176 @@
+{
+  "schema": "anvil.research_docs.v1",
+  "source_repo": "AnvilSystemsCode/LarpCity",
+  "issues": [
+    {
+      "issue": "ANV-35",
+      "title": "ANV-35 — Phase-one deep-tech intelligence vault",
+      "directory": "01-deep-tech-vault",
+      "files": [
+        {
+          "path": "01-deep-tech-vault/01_deep_tech_vault.md",
+          "bytes": 249149,
+          "sha256": "561fbf690bfecd5039eae7484c9f0d28340fa5277ea2697f765360e8c071df98",
+          "description": "16-worker DeepSwarm vault: 6 domains, 276 entries, independent source verification"
+        },
+        {
+          "path": "01-deep-tech-vault/01_deep_tech_vault.json",
+          "bytes": 366149,
+          "sha256": "1453683c7a12150f592f897b786103e180e737437c724d1b1fc444d5126542b1",
+          "description": "Structured vault data (entries, evidence, metadata)"
+        }
+      ]
+    },
+    {
+      "issue": "ANV-36",
+      "title": "ANV-36 — ANVIL OS OSS stack manifest",
+      "directory": "02-stack-manifest",
+      "files": [
+        {
+          "path": "02-stack-manifest/02_stack_manifest.md",
+          "bytes": 72304,
+          "sha256": "7fcaa5fe04fa48cbdca2078d987bb8fac5a61226deab3697490c5b09f4438df4",
+          "description": "Curated OSS stack: 35 core repos, 63 expanded/registry repos, API/licence/gap notes"
+        },
+        {
+          "path": "02-stack-manifest/02_stack_manifest.json",
+          "bytes": 173231,
+          "sha256": "1ccf2844434aca2afa8a9494585e91e69dfb2d277b2ac82420f0fe4c98be5480",
+          "description": "Structured stack manifest"
+        }
+      ]
+    },
+    {
+      "issue": "ANV-37",
+      "title": "ANV-37 — Visual engine spec (city renderer + HUD)",
+      "directory": "03-visual-engine-spec",
+      "files": [
+        {
+          "path": "03-visual-engine-spec/03_visual_engine_spec.md",
+          "bytes": 17067,
+          "sha256": "57aca304fdcde0023b621b92934c26291d425acc4c7ceea93d097c13bbc9e570",
+          "description": "WebGPU/WebGL, geospatial, graph, typography, motion and design tokens"
+        }
+      ]
+    },
+    {
+      "issue": "ANV-38",
+      "title": "ANV-38 — ANVIL OS master blueprint (signed off)",
+      "directory": "04-anvil-master-blueprint",
+      "files": [
+        {
+          "path": "04-anvil-master-blueprint/04_anvil_master_blueprint.md",
+          "bytes": 144141,
+          "sha256": "6083b26ed49e1b1cec0add7c77fcda6f7290bce02743970379b72baec42300b3",
+          "description": "Controller audit: keep/reframe/kill, final 5-agent DAG, build order and gates"
+        },
+        {
+          "path": "04-anvil-master-blueprint/16_review_worker_outputs.json",
+          "bytes": 120943,
+          "sha256": "bd1f15a8656b22c952600b0ec65be14b1038c33c145321e15d19190c1aafe35c",
+          "description": "16 Controller review-worker outputs and purge log data"
+        }
+      ]
+    },
+    {
+      "issue": "ANV-39",
+      "title": "ANV-39 — Voice-first onboarding, continuous work and Turbo controls",
+      "directory": "05-voice-interaction-spec",
+      "files": [
+        {
+          "path": "05-voice-interaction-spec/anv39_interaction_spec.md",
+          "bytes": 123628,
+          "sha256": "e3accda5c674c61beed83abd67bfc37994e99a31ac05436431eb69ceb6a4f5cc",
+          "description": "Interaction spec v0.7; includes frontend-only release clearance and unresolved pilot gates"
+        }
+      ]
+    },
+    {
+      "issue": "ANV-40",
+      "title": "ANV-40 — Prompting, games/casino mechanics and metered AI plans",
+      "directory": "06-prompting-and-ai-pricing",
+      "files": [
+        {
+          "path": "06-prompting-and-ai-pricing/anv40_final_cited_comparison.md",
+          "bytes": 61599,
+          "sha256": "032c4f72a88e4e366e5e2873c03c82cf329c3340f99a839f7ea9fba9d67ac6e0",
+          "description": "Final cited comparison for Systems Builder and ANV-34"
+        }
+      ]
+    },
+    {
+      "issue": "ANV-42",
+      "title": "ANV-42 — 16-worker DeepSwarm contractor revenue and operations matrix (Sweden first)",
+      "directory": "07-contractor-workflow-matrix",
+      "files": [
+        {
+          "path": "07-contractor-workflow-matrix/workflow_matrix.md",
+          "bytes": 164559,
+          "sha256": "8e282a128105f7b6c09eec11d70c2f86f7e42c966f71a625f522d093c925be2d",
+          "description": "Primary report: vendor evidence vs proven outcomes, workflow matrix, compliance and OSS gaps"
+        },
+        {
+          "path": "07-contractor-workflow-matrix/workflow_matrix.json",
+          "bytes": 351410,
+          "sha256": "ab2be3c5d6b8aac8d5b21cf8ad3fdf916eae95dae1e872f9d00df4869c7ca8bf",
+          "description": "Structured matrix and gap register"
+        },
+        {
+          "path": "07-contractor-workflow-matrix/gap_register.csv",
+          "bytes": 20711,
+          "sha256": "032af86a8d8e912377c653c450559d343867c2d4ad544562dc2bb5bb0e260ec5",
+          "description": "20 prioritized gaps"
+        },
+        {
+          "path": "07-contractor-workflow-matrix/oss_reuse_map.csv",
+          "bytes": 6233,
+          "sha256": "a1cfe03424ea44d4225a26b0b9d632d128641b2490b1e98acf858a3ca4e15388",
+          "description": "OSS reuse map by workflow"
+        },
+        {
+          "path": "07-contractor-workflow-matrix/evidence_ledger.csv",
+          "bytes": 33052,
+          "sha256": "a55d41240bd358202200daa274aadd6f20880969fe929456156d7368664e1bf9",
+          "description": "163 unique sources with verification status"
+        },
+        {
+          "path": "07-contractor-workflow-matrix/worker_receipts.json",
+          "bytes": 17579,
+          "sha256": "ea30ce131a44f9b13ea2d4821e862fc071e76094088817fdb98c2a5fa3f18b1f",
+          "description": "16 worker receipts, timing, token and cost telemetry"
+        },
+        {
+          "path": "07-contractor-workflow-matrix/mock_test_results.json",
+          "bytes": 1952,
+          "sha256": "ef427a015ddc30b2bfea20c5eecf8a74759e90f3568e2d9cb3c7f43b2c5c28d8",
+          "description": "7/7 mock pipeline checks passed"
+        }
+      ]
+    },
+    {
+      "issue": "ANV-43",
+      "title": "ANV-43 — Contractor profit roadmap and stage gates",
+      "directory": "08-contractor-profit-roadmap",
+      "files": [
+        {
+          "path": "08-contractor-profit-roadmap/anv43_roadmap.md",
+          "bytes": 96318,
+          "sha256": "7c01b06b716a719e58138c6890feddab636509096df591c95b0ceb960fc0834a",
+          "description": "Build Now / Build Next / Optional, transition thresholds, offer trace and incrementality model"
+        },
+        {
+          "path": "08-contractor-profit-roadmap/anv43_roadmap.csv",
+          "bytes": 14118,
+          "sha256": "fa7445c991668e71a1067612b035129090b98ce1f3175313258fd3c7e393340a",
+          "description": "Roadmap table"
+        },
+        {
+          "path": "08-contractor-profit-roadmap/anv43_offer_model.json",
+          "bytes": 5366,
+          "sha256": "7f3647ee4b104e759eef5b366171e0209513cf0ec4872f4365226a1366ae6bba",
+          "description": "Offer and incrementality model"
+        }
+      ]
+    }
+  ]
+}
